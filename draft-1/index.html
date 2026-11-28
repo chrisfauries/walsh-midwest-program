@@ -301,7 +301,7 @@
     if (st) {
       const t = U.staff(P.lessonStaff[+st.dataset.staff]);
       body.style.removeProperty("--c");
-      body.innerHTML = `<img alt="" src="${PH.photoFor(t, PAL)}"><h3>${e(t.name)}</h3><div class="inst">${e(t.role)}</div><div class="bio">${U.paras(t.bio)}</div><a class="link" href="${e(t.link)}">${e(t.linkLabel)} →</a>${t.linkPlaceholder ? ' <span class="ph">mock link</span>' : ""}<br><button class="close" autofocus>Close</button>`;
+      body.innerHTML = `<img alt="" src="${PH.photoFor(t, PAL)}"><h3>${e(t.name)}</h3><div class="inst">${e(t.role)}</div><div class="bio">${U.paras(t.bio)}</div>${t.link ? `<a class="link" href="${e(t.link)}">${e(t.linkLabel)} →</a>` : ""}<br><button class="close" autofocus>Close</button>`;
       dlg.showModal();
     }
     if (ev.target.closest(".close") || ev.target === dlg) dlg.close();

@@ -332,7 +332,7 @@
     const sf = ev.target.closest("[data-staff]");
     if (sf) {
       const t = U.staff(P.lessonStaff[+sf.dataset.staff]);
-      dlg.innerHTML = `<div class="prof"><button class="close" aria-label="Close">×</button><img alt="" style="object-position:50% 20%" src="${PH.photoFor(t, PAL)}"><div class="in"><h3>${e(t.name)}</h3><div class="role">${e(t.role)}</div><div class="bio">${U.paras(t.bio)}</div><a class="biolink" href="${e(t.link)}">${e(t.linkLabel)} →</a>${t.linkPlaceholder ? ' <span class="ph">mock link</span>' : ""}</div></div>`;
+      dlg.innerHTML = `<div class="prof"><button class="close" aria-label="Close">×</button><img alt="" style="object-position:50% 20%" src="${PH.photoFor(t, PAL)}"><div class="in"><h3>${e(t.name)}</h3><div class="role">${e(t.role)}</div><div class="bio">${U.paras(t.bio)}</div>${t.link ? `<a class="biolink" href="${e(t.link)}">${e(t.linkLabel)} →</a>` : ""}</div></div>`;
       dlg.showModal(); return;
     }
     if (ev.target.closest(".close") || ev.target === dlg) dlg.close();

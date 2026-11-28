@@ -33,7 +33,7 @@ window.PROGRAM = {
   welcome: {
     placeholder: true,
     heading: "Welcome to Chicago",
-    body: "[Placeholder welcome letter from the directors] Thank you for joining us for this once-in-a-lifetime performance. Being invited to perform at The Midwest Clinic is one of the highest honors a school band can receive, and these students have earned every moment on this stage through thousands of hours of practice, sectionals, and Friday rehearsals. This is the second time in its history that the Walsh Honor Band has performed at The Midwest Clinic. We are so proud of them — and so grateful to the families, teachers, and community who made this trip possible.",
+    body: "[Draft] Thank you for joining us for this once-in-a-lifetime performance. Being invited to perform at The Midwest Clinic is one of the highest honors a school band can receive, and these students have earned every moment on this stage through thousands of hours of practice, sectionals, and Friday rehearsals. This is the second time in its history that the Walsh Honor Band has performed at The Midwest Clinic. We are so proud of them — and so grateful to the families, teachers, and community who made this trip possible.",
     signedBy: "Jennifer Bergeron, Stone Wang & Zachary Glaser",
   },
 
@@ -43,11 +43,12 @@ window.PROGRAM = {
     {
       title: "Crosswalk",
       composer: "Dennis Llinás",
+      composerPhoto: "images/composers/dennis-llinas.jpg",
       duration: "",
       placeholder: true,
-      description: "[Placeholder — no published program note found yet] A bright, kinetic opener that captures the rush of a busy city intersection — overlapping rhythms, bold brass, and a melody that keeps darting through the traffic.",
-      composerBio: "Dennis Llinás is a Cuban-Colombian conductor and composer and the Director of Bands at the University of Oregon, where he conducts the Wind Ensemble and oversees the band area. A native of Hialeah, Florida, he studied at Florida International University and The University of Texas. He is also one of the mentors Mr. Glaser credits with shaping his own teaching.",
-      why: "[Placeholder] We open with Crosswalk because it is pure energy — every section gets a moment in the spotlight.",
+      description: "[Draft] A bright, kinetic opener that captures the rush of a busy city intersection — overlapping rhythms, bold brass, and a melody that keeps darting through the traffic.",
+      composerBio: "[Draft] Dennis Llinás is a Cuban-Colombian conductor and composer and the Director of Bands at the University of Oregon, where he conducts the Wind Ensemble and oversees the band area. A native of Hialeah, Florida, he studied at Florida International University and The University of Texas. He is also one of the mentors Mr. Glaser credits with shaping his own teaching.",
+      why: "[Draft] We open with Crosswalk because it is pure energy from the very first beat — and because Dr. Llinás was one of Mr. Glaser's mentors, it felt like the right way to begin.",
     },
     {
       title: "Dystopia",
@@ -55,65 +56,70 @@ window.PROGRAM = {
       composerPhoto: "images/composers/jay-coles.jpg",
       duration: "≈ 2½ min",
       description: "Dystopia is a dark and brooding musical exploration of a nation severely damaged by a long war. Filled with driving rhythms, blazing dissonances, and rapid-fire tuttis, it places the musicians at the center of the ruin, where everyone plays a part in the final escape. Inspired by blockbuster dystopian film trilogies, it tells the story of a society working together to survive and rebuild — a musical toast to the idea of working together to break free.",
-      composerBio: "Jay Coles writes music for young bands that is unique yet accessible, and has quickly become one of the most-played new voices in the concert band world. Dystopia, published by C. Alan Publications, was selected as a 2017–18 J.W. Pepper Editor's Choice.",
-      why: "[Placeholder] Dystopia challenges our students to play with intensity and control at the same time.",
+      composerBio: "[Draft] Jay Coles writes music for young bands that is unique yet accessible, and has quickly become one of the most-played new voices in the concert band world. Dystopia, published by C. Alan Publications, was selected as a 2017–18 J.W. Pepper Editor's Choice.",
+      why: "[Draft] Dystopia asks our students to play with intensity and control at the same time. Every section has a role in the story's escape, and it has become a band favorite.",
       sources: ["https://c-alanpublications.com/dystopia/"],
     },
     {
       title: "Rozana",
       composer: "Reena Esmail",
+      composerPhoto: "images/composers/reena-esmail.jpg",
       duration: "",
       placeholder: true,
-      description: "Clear phrasing and imaginative use of color define this expressive work. Its transparent textures and rich harmonic language let the band focus on musical shaping, balance, and tone — music that sounds mature, confident, and deeply expressive. [Add composer's note on the meaning of “Rozana.”]",
-      composerBio: "Reena Esmail works between the worlds of Indian and Western classical music, and brings communities together through the creation of equitable musical spaces. She holds degrees from The Juilliard School and the Yale School of Music, and her music is performed by orchestras, choirs, and ensembles around the world.",
-      why: "[Placeholder] Rozana teaches us to listen — it asks for beautiful, connected phrasing.",
+      description: "Clear phrasing and imaginative use of color define this expressive work. Its transparent textures and rich harmonic language let the band focus on musical shaping, balance, and tone — music that sounds mature, confident, and deeply expressive. [Draft] “Rozana” means “daily” in Hindi and Urdu, and the piece reflects on the quiet beauty found in small, everyday moments.",
+      composerBio: "[Draft] Reena Esmail works between the worlds of Indian and Western classical music, and brings communities together through the creation of equitable musical spaces. She holds degrees from The Juilliard School and the Yale School of Music, and her music is performed by orchestras, choirs, and ensembles around the world.",
+      why: "[Draft] Rozana teaches us to listen. There is nowhere to hide in its long, connected phrases, and it has taught our band to sing in a way it never had before.",
       sources: ["https://www.jwpepper.com/rozana-11628239/p"],
     },
     {
       title: "Ogres and Goblins and Trolls, Oh My!",
       composer: "Julie Giroux",
+      composerPhoto: "images/composers/julie-giroux.jpg",
       duration: "≈ 4 min",
       description: "Commissioned by Dan Bassett and the South Florida Pride Concert Band, this is Halloween-style music in the spirit of Grieg's “In the Hall of the Mountain King.” Giroux started with her favorite gaming characters — ogres, goblins and trolls — and heard how the words fit the rhythm of “Lions and Tigers and Bears, Oh My!” In her words: “It has several great sound effects that involve everybody in the band, crazy fun melodies, and you never know what is coming next.”",
-      composerBio: "Julie Giroux is an American composer and orchestrator whose career began in film and television scoring. She has written well over a hundred works for wind band, published through her own company, Giroux Music, and her music is performed by ensembles of every level around the world.",
-      why: "[Placeholder] Because band should be fun! This piece lets the students show off character and a little bit of theatre.",
+      composerBio: "[Draft] Julie Giroux is an American composer and orchestrator whose career began in film and television scoring. She has written well over a hundred works for wind band, published through her own company, Giroux Music, and her music is performed by ensembles of every level around the world.",
+      why: "[Draft] Because band should be fun! The sound effects and big personality let our students show the audience how much they love making music together.",
       sources: ["https://www.girouxmusic.com/products/ogres-and-goblins-and-trolls-oh-my"],
     },
     {
       title: "Simple Suite",
       composer: "Tyler S. Grant",
+      composerPhoto: "images/composers/tyler-s-grant.jpg",
       duration: "",
       description: "A four-movement suite — Intrada, Dance, Song, and March — that moves from a bright fanfare to a lilting 6/8 dance, a lyrical song, and finally a brisk march. Simple Suite won the 2026 Barbara Buehlman Prize for Composition, presented by The Midwest Clinic, and was commissioned by a consortium of bands led by Jared Brockmeyer.",
-      composerBio: "Tyler S. Grant is an internationally recognized composer, arranger, conductor, and clinician of music for concert bands, orchestras, and chamber ensembles of all levels. His music appears regularly on region and all-state programs and Editor's Choice lists, and has been performed at The Midwest Clinic, Carnegie Hall, and the Macy's Thanksgiving Day Parade. He credits his mentor Brian Balmages as pivotal to his success.",
-      why: "[Placeholder] Simple music is never easy. This suite puts our tone, balance and blend on full display.",
+      composerBio: "[Draft] Tyler S. Grant is an internationally recognized composer, arranger, conductor, and clinician of music for concert bands, orchestras, and chamber ensembles of all levels. His music appears regularly on region and all-state programs and Editor's Choice lists, and has been performed at The Midwest Clinic, Carnegie Hall, and the Macy's Thanksgiving Day Parade. He credits his mentor Brian Balmages as pivotal to his success.",
+      why: "[Draft] Simple music is never easy. Each movement puts our tone, balance, and blend on full display — and it is a thrill to play this year's Buehlman Prize winner at the clinic that awarded it.",
       sources: ["https://www.alfred.com/products/simple-suite-for-band-98-tsgb047", "https://www.alfred.com/pages/authors/tyler-grant-a1O6S00000GfjxSUAR"],
     },
     {
       title: "Frequency",
       composer: "Minoo Dixon",
-      composerPhoto: "images/composers/minoo-dixon.webp",
+      composerPhoto: "images/composers/minoo-dixon.jpg",
       duration: "≈ 4 min",
       description: "Minimalist techniques fuel this engaging work: gradually layered percussion establishes a compelling groove that immediately draws listeners in. Repetition stays purposeful as evolving texture and color keep the music moving forward with momentum, focus, and drive.",
-      composerBio: "Minoo Dixon (b. 1999) is an Asian-American composer recognized by ASCAP and the National Federation of Music Clubs, writing exciting music meant to be enjoyed by performers and audience alike. He grew up in Suwanee, Georgia, studied at Berklee College of Music, and earned his composition degree at New England Conservatory under Michael Gandolfi.",
-      why: "[Placeholder] Frequency is a masterclass in rhythmic precision — every player has to lock in with the band.",
+      composerBio: "[Draft] Minoo Dixon (b. 1999) is an Asian-American composer recognized by ASCAP and the National Federation of Music Clubs, writing exciting music meant to be enjoyed by performers and audience alike. He grew up in Suwanee, Georgia, studied at Berklee College of Music, and earned his composition degree at New England Conservatory under Michael Gandolfi.",
+      why: "[Draft] Frequency is a lesson in rhythmic precision. Every player has to lock in with the percussion groove, and when it clicks, the whole band moves as one.",
       sources: ["https://www.jwpepper.com/frequency-11665008/p", "https://www.minoodixon.com/about"],
     },
     {
       title: "Pale Blue Dot",
       composer: "James M. David",
+      composerPhoto: "images/composers/james-m-david.jpg",
       duration: "≈ 4 min",
       description: "Subtitled “A Song for Carl,” Pale Blue Dot is a tribute to astronomer Carl Sagan and the famous Voyager 1 photograph of Earth. The music follows the spacecraft's journey in two parts: first leaving Earth and breaking beyond the solar system, then looking backward at home in all its fragility. It was commissioned by Dr. Erik Johnson and the Colorado State University Middle School Outreach Ensemble.",
-      composerBio: "James M. David (b. 1978) is an American composer and professor of music theory and composition at Colorado State University. His works for winds — including Urban Light, Ghosts of the Old Year, and Two-Lane Blacktop — are performed widely, and he has described Pale Blue Dot as his best work for young band to date.",
-      why: "[Placeholder] Pale Blue Dot is the emotional heart of our program.",
+      composerBio: "[Draft] James M. David (b. 1978) is an American composer and professor of music theory and composition at Colorado State University. His works for winds — including Urban Light, Ghosts of the Old Year, and Two-Lane Blacktop — are performed widely, and he has described Pale Blue Dot as his best work for young band to date.",
+      why: "[Draft] Pale Blue Dot is the emotional heart of our program. Once our students read Carl Sagan's words about the photograph, the music took on a whole new meaning for them.",
       sources: ["https://www.windrep.org/Pale_Blue_Dot"],
     },
     {
       title: "Street Music",
       composer: "Aakash Mittal",
+      composerPhoto: "images/composers/aakash-mittal.jpg",
       duration: "",
       placeholder: true,
-      description: "Street Music draws on the outdoor ritual and festival music Mittal heard while living in Kolkata, India — the improvised rhythms and sounds of the street woven into a vibrant, rhythmic collage. [Add the composer's program note from the score.]",
-      composerBio: "Aakash Mittal is a saxophonist and composer whose music explores the meeting points of jazz, Hindustani classical music, and contemporary composition. His works for winds include Salt March, Three Songs of Bengal, and Poorvi: An Evening Raga, published by Murphy Music Press.",
-      why: "[Placeholder] Street Music lets the band groove — it is full of rhythm and personality.",
+      description: "Street Music draws on the outdoor ritual and festival music Mittal heard while living in Kolkata, India — the improvised rhythms and sounds of the street woven into a vibrant, rhythmic collage. [Draft] Listen for melodies passed between sections like conversations on a crowded street, over layers of percussion inspired by festival drumming.",
+      composerBio: "[Draft] Aakash Mittal is a saxophonist and composer whose music explores the meeting points of jazz, Hindustani classical music, and contemporary composition. His works for winds include Salt March, Three Songs of Bengal, and Poorvi: An Evening Raga, published by Murphy Music Press.",
+      why: "[Draft] Street Music lets the band groove. It pushed our students to explore new rhythms and colors, and it reminds us that music lives everywhere — not just on the concert stage.",
       sources: ["https://www.windrep.org/Aakash_Mittal"],
     },
     {
@@ -122,9 +128,9 @@ window.PROGRAM = {
       composerPhoto: "images/composers/randall-standridge.jpg",
       duration: "",
       placeholder: true,
-      description: "[Placeholder — confirm commission details] Titled after the Walsh Band motto — “The way we do anything is the way we do everything” — this 2026 work celebrates hard work, attention to detail, and pride in doing things the right way. Standridge also wrote “Affirmation,” which the Walsh Honor Band performed at its first Midwest Clinic appearance in 2021.",
-      composerBio: "Randall Standridge (b. 1976) earned his bachelor's and master's degrees from Arkansas State University and served as Director of Bands at Harrisburg High School in Arkansas from 2001 to 2013 before becoming a full-time composer and marching arts designer. His music is performed internationally, appears in the Teaching Music Through Performance in Band series, and has been featured many times at The Midwest Clinic. He also leads the unBroken Project, a musical initiative about mental health.",
-      why: "[Placeholder] This one is personal — our motto is in the title.",
+      description: "[Draft] Commissioned by the Walsh Middle School Band for this performance and titled after the Walsh Band motto — “The way we do anything is the way we do everything” — this 2026 work celebrates hard work, attention to detail, and pride in doing things the right way. Standridge also wrote “Affirmation,” which the Walsh Honor Band performed at its first Midwest Clinic appearance in 2021.",
+      composerBio: "[Draft] Randall Standridge (b. 1976) earned his bachelor's and master's degrees from Arkansas State University and served as Director of Bands at Harrisburg High School in Arkansas from 2001 to 2013 before becoming a full-time composer and marching arts designer. His music is performed internationally, appears in the Teaching Music Through Performance in Band series, and has been featured many times at The Midwest Clinic. He also leads the unBroken Project, a musical initiative about mental health.",
+      why: "[Draft] This one is personal: our motto is in the title. Hearing our students play music written about who they are as a band is something we will never forget.",
       sources: ["https://www.randallstandridge.com/about"],
     },
     {
@@ -133,8 +139,8 @@ window.PROGRAM = {
       composerPhoto: "images/composers/nathan-hervey.jpg",
       duration: "",
       description: "Joyful and uplifting, Dancing in the Sun celebrates the shared human experience of dance. Symphonic and pop influences blend as the music shifts between 4/4 and 3/4 to create a buoyant rhythmic flow, full of syncopation, energetic melodies, and colorful scoring.",
-      composerBio: "[Add bio] Nathan Hervey is a composer of music for concert band whose works, including Sonic Pathways and Everyday Heroes, are published by Randall Standridge Music and C.L. Barnhouse.",
-      why: "[Placeholder] We wanted to end the way we feel about this trip: joyful, bright and grateful.",
+      composerBio: "[Draft] Nathan Hervey is a composer of music for concert band whose works, including Sonic Pathways and Everyday Heroes, are published by Randall Standridge Music and C.L. Barnhouse. His music is known for its bright energy, singable melodies, and parts that let every section of a young band shine.",
+      why: "[Draft] We wanted to end the way we feel about this trip: joyful, bright, and grateful. Dancing in the Sun sends everyone out of the hall smiling.",
       sources: ["https://www.jwpepper.com/dancing-in-the-sun-11684712/p"],
     },
   ],
@@ -183,11 +189,11 @@ window.PROGRAM = {
   ].map(g => ({ ...g, photo: `images/sections/${g.id}.jpg` })),
 
   // Second, candid band photo (official Midwest photo shoot)
-  bandPhotoCandid: { photo: "images/band-playground.jpg", caption: "“[Placeholder quote — add something meaningful about this group here.]”", captionPlaceholder: true },
+  bandPhotoCandid: { photo: "images/band-playground.jpg", caption: "[Draft] “The best part isn't the stage — it's the people standing right next to you.” — Walsh Honor Band student", captionPlaceholder: true },
 
   bandPhoto: {
     photo: "images/full-band.jpg",
-    caption: "“[Placeholder quote — add something meaningful about the band here.]”",
+    caption: "[Draft] “Every one of these musicians chose to do the small things well. Today, all of those small things add up to something big.” — Jennifer Bergeron",
     captionPlaceholder: true,
   },
 
@@ -229,7 +235,7 @@ Ms. Bergeron's bands at Walsh have consistently been awarded unanimous first div
 Under Ms. Bergeron's direction, the students at Walsh have multiple opportunities each year to participate in solo recitals and a prolific chamber music program, as well as concert bands. She is honored to share her passion for music and learning with the Walsh students each day and has the great pleasure of being supported by an outstanding staff who reflect the same desire to provide quality music education.
 
 Ms. Bergeron received her Bachelor of Music Education degree from Louisiana State University, where she participated in numerous performing groups including the Wind Ensemble under the direction of Frank Wickes.`,
-      quote: "[Placeholder quote from Ms. Bergeron]",
+      quote: "[Draft] Nothing about today happened by accident. These students chose, again and again, to do the small things well — and that is what you are hearing.",
       quotePlaceholder: true,
     },
     {
@@ -242,7 +248,7 @@ Ms. Bergeron received her Bachelor of Music Education degree from Louisiana Stat
 Mr. Wang's teaching experience includes a diverse range of students and ensembles. He has been a part of the Phantom Regiment Drum and Bugle Corps brass education staff since the 2019 Drum Corps International season, and is a regular consultant, choreographer, and adjudicator of the marching arts.
 
 Mr. Wang is grateful to be a part of the Walsh Band family and is excited to share his love for music, learning, and community with the students, parents, and teachers of the Walsh Band. In his spare time, he enjoys learning new recipes, lifting weights, reading, and taking naps under the sun in his backyard.`,
-      quote: "[Placeholder quote from Mr. Wang]",
+      quote: "[Draft] My favorite part of this journey has been watching these students learn to truly listen to each other. That is where the magic happens.",
       quotePlaceholder: true,
     },
     {
@@ -255,7 +261,7 @@ Mr. Wang is grateful to be a part of the Walsh Band family and is excited to sha
 Mr. Glaser has taught a diverse range of ensembles spanning middle school, high school, and collegiate levels, including concert bands, jazz ensembles, chamber groups, and marching bands, as well as conducting and leadership courses. His musical and educational philosophies have been shaped by mentors including Allen Barnhill, Dr. Dennis Llinás, Jerry Hou, Todd Zimbelman, and Carson Keeble.
 
 At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of his students, fostering a love of music that will last a lifetime. In his leisure time he enjoys reading, cooking, tending to his house plant collection, and discovering new hiking trails.`,
-      quote: "[Placeholder quote from Mr. Glaser]",
+      quote: "[Draft] Every rehearsal, these musicians showed up curious and ready to work. I am so proud of who they have become, on and off the stage.",
       quotePlaceholder: true,
     },
   ],
@@ -279,12 +285,12 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
     { name: "Jane Botkin", instrument: "Percussion", photo: "images/staff/jane-botkin.png" },
     { name: "Conor Nolan", instrument: "Percussion", photo: "images/staff/conor-nolan.jpg" },
   ],
-  lessonStaffIntro: "Our wonderful team of private lesson teachers hold bachelor's, master's, and doctoral degrees from some of the best music institutions in America, including The Juilliard School, The University of Texas, The University of Michigan, Indiana University, Yale University, Louisiana State University, and more.",
-  lessonStaffBioPlaceholder: "[Placeholder bio] A short paragraph about this teacher's background, performing career, and how long they have taught Walsh students.",
+  lessonStaffIntro: "[Draft] Our wonderful team of private lesson teachers hold bachelor's, master's, and doctoral degrees from some of the best music institutions in America, including The Juilliard School, The University of Texas, The University of Michigan, Indiana University, Yale University, Louisiana State University, and more.",
+  lessonStaffBioPlaceholder: "[Draft] A short paragraph about this teacher's background, performing career, and how long they have taught Walsh students.",
 
   // ---- Administration -------------------------------------------------
   administration: [
-    { name: "[Principal Name]", role: "Principal, Walsh Middle School", placeholder: true },
+    { name: "Rudy Reyes", role: "Principal, Walsh Middle School" },
     { name: "Jager Loyde", role: "RRISD Fine Arts Director of Instrumental Music" },
     { name: "Tim Lowke", role: "RRISD Fine Arts Director of Visual & Performing Arts" },
   ],
@@ -292,9 +298,11 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
   // About the Walsh Band program (Draft 6) — PLACEHOLDER, director to write
   aboutProgram: {
     heading: "The Walsh Band Program",
-    body: `[Placeholder] A few paragraphs about the Walsh Middle School Band program: how many students and bands it includes, the concert bands, chamber music and solo opportunities, past honors, and what makes the program special.
+    body: `[Draft] The Walsh Middle School Band program in Round Rock, Texas, serves students in sixth through eighth grade across four concert bands — Honor, Symphonic, Concert, and Intermediate — along with a thriving chamber music program and solo recitals throughout the year.
 
-[Placeholder] Add details about the community, families and staff that support the program.`,
+[Draft] Walsh bands consistently earn unanimous first division ratings, Best in Class, and Overall Outstanding Band honors. The program is a regular National Winner in the Foundation for Music Education's Mark of Excellence competition, was named a top-10 CCC band in Texas in 2019 and 2025, and sent its percussion ensemble to the Percussive Arts Society International Convention in 2018. The Honor Band first performed at The Midwest Clinic in 2021.
+
+[Draft] None of it happens without our families, our private lesson teachers, and the Round Rock ISD administrators and Walsh staff who believe in what music does for kids. Together, we hold to a simple idea: the way we do anything is the way we do everything.`,
     placeholder: true,
   },
 
@@ -303,16 +311,18 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
     photo: "images/band-2025-26.jpg",
     caption: "The 2025–2026 Walsh Honor Band",
     letterHeading: "To the 2025–2026 Honor Band",
-    letter: `[Placeholder letter] Dear 2025–2026 Honor Band,
+    letter: `[Draft] Dear 2025–2026 Honor Band,
 
-[Placeholder] A letter from the directors thanking last year's Honor Band, whose performances earned this invitation to The Midwest Clinic.
+An invitation to perform at The Midwest Clinic begins with a recording — and that recording is yours. Every sectional, every early-morning rehearsal, and every time you chose to fix one more measure is part of what happens on this stage today.
 
-[Placeholder] Closing thoughts and signature.`,
-    signedBy: "[Signature — Directors' names]",
+Many of you have moved on to high school bands, and we hope you know you are still part of this one. The musicians performing today are standing on the foundation you built.
+
+Thank you for your hard work, your kindness to each other, and your belief in what we could do together. We are so proud of you.`,
+    signedBy: "[Draft] Jennifer Bergeron, Stone Wang & Zachary Glaser",
     placeholder: true,
   },
 
-  thanks: "The driving force behind every successful student is a family who truly values their child's education. The Walsh Band staff extends our heartfelt thanks to all parents for their continued support and commitment to their child's musical journey. We are deeply grateful for everything you do to make the Walsh Band program thrive.",
+  thanks: "[Draft] The driving force behind every successful student is a family who truly values their child's education. The Walsh Band staff extends our heartfelt thanks to all parents for their continued support and commitment to their child's musical journey. We are deeply grateful for everything you do to make the Walsh Band program thrive.",
 };
 
 /* ---------- Student headshots ----------
@@ -400,6 +410,97 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
 Object.assign(window.PROGRAM.students["Yuno Mishina"], { instrumentLabel: "Soprano & Alto Saxophone" });
 Object.assign(window.PROGRAM.students["Asmi Alex Thomas"], { instrumentLabel: "Bass & Contrabass Clarinet" });
 
+/* ---------- Mock text for review ([Draft]) ----------
+ * Made-up but realistic quotes and bios so the drafts read like a finished program.
+ * Real text wins: set students[name].quote or lessonStaff[i].bio and the mock is ignored.
+ */
+window.PROGRAM.mock = {
+  studentQuotes: {
+    "Hyein Lee": "[Draft] I used to be too nervous to play in front of my section. Now I'm playing in Chicago, and that still doesn't feel real.",
+    "Laura Zhao": "[Draft] The flute section is like a second family. We've practiced the hard runs in Frequency together more times than I can count.",
+    "Joie Park": "[Draft] My favorite moment is the silence right before the first note, when the whole band is breathing together.",
+    "Abbie Ding": "[Draft] I want to remember this feeling forever — playing for people who love band as much as we do.",
+    "Nancy Liu": "[Draft] Pale Blue Dot makes me think about how small we are, and how big it feels to play it together.",
+    "Ana Luisa Salcedo": "[Draft] My whole family is in the audience today. I hope they can pick out the flutes!",
+    "Amelie Pribadi": "[Draft] Every early-morning rehearsal was worth it for this moment.",
+    "Navni Prasad": "[Draft] I learned that the way we do anything really is the way we do everything — even long tones.",
+    "Sofia Russell": "[Draft] People always ask me what a bassoon is. Today I get to show them.",
+    "Zlata Karmalitova": "[Draft] The low, sneaky bassoon parts in Ogres and Goblins are my favorite part of the whole program.",
+    "Scarlet Mobley": "[Draft] Tuning the band is a lot of pressure, but I love being the note everyone listens for.",
+    "Chasity Coburn": "[Draft] Rozana has the most beautiful oboe line. I get chills every time we play it.",
+    "Serena Wang": "[Draft] Honor Band taught me that practicing isn't about being perfect. It's about getting a little better every day.",
+    "Jake Hwang": "[Draft] I'm excited to hear the other groups at the clinic — and to try real Chicago deep-dish pizza.",
+    "Connor Lee": "[Draft] Crosswalk is so fast that we joke our fingers need their own crosswalk.",
+    "Jian Park": "[Draft] I never thought a middle school band could sound like this. I'm proud to be part of it.",
+    "Eshan Nair": "[Draft] Sectionals were tough, but our clarinet section got so much closer this year.",
+    "Elisabeth Terry": "[Draft] I hope someone in the audience hears us today and decides to start playing an instrument.",
+    "Niki Karthikeyan": "[Draft] My favorite part is when the whole band crescendos together and the sound just fills the room.",
+    "Aidan Vu": "[Draft] This is the biggest thing I've ever done. I'm nervous, but the good kind of nervous.",
+    "Natalia Ybarra": "[Draft] Thank you to my parents for every ride to rehearsal. This one is for you.",
+    "Abhinav Kankanala": "[Draft] Bass clarinets are the secret foundation of the band. You'd miss us if we were gone!",
+    "Asmi Alex Thomas": "[Draft] Switching between bass and contrabass clarinet keeps me on my toes. I love that low rumble.",
+    "Gabriel Zhang": "[Draft] Street Music has a groove that makes it really hard not to tap your foot while you play.",
+    "Yuno Mishina": "[Draft] Getting to play soprano sax for this concert was a dream. I practiced my part every single night.",
+    "Elli Hwang": "[Draft] Our sax section worked so hard this year, but we had a lot of fun doing it.",
+    "Vedha Vigneswaran": "[Draft] I want to remember what it feels like to walk on stage with my best friends.",
+    "Ekagra Saksham": "[Draft] Midwest showed me that if you put in the work, amazing things can happen.",
+    "Hasini Hewa-Kasakarage": "[Draft] Being the only tenor sax means I have to be confident. This band helped me find that.",
+    "Seungyu Kang": "[Draft] Bari sax holds everything down. Listen for the big low notes in Dystopia — that's us.",
+    "Zack Bingham": "[Draft] The fanfare that opens Simple Suite is my favorite thing to play. It feels like announcing something important.",
+    "Everett Platt": "[Draft] We practiced playing softly as much as playing loud. Trumpets can be gentle too!",
+    "Sunwoo Jung": "[Draft] When I joined band in sixth grade, I didn't even know what Midwest was. Now we're here.",
+    "Theo Nellans": "[Draft] I'm proud of how much our section listens to each other now.",
+    "Yenny Chae": "[Draft] Chicago in December is freezing, but I'm too excited to notice.",
+    "Malhar Bagal": "[Draft] This band taught me that every part matters, even the ones nobody notices.",
+    "Jude Ferrero": "[Draft] I can't wait to look out from the stage and see everyone who came to hear us.",
+    "SJ Kuk": "[Draft] People say horn is the hardest instrument, and that's exactly why I love it.",
+    "Tamanna Narayan": "[Draft] The horn melody in Pale Blue Dot is my favorite moment of the whole concert.",
+    "Thoshika Gali": "[Draft] I've grown so much as a musician this year — and as a person.",
+    "Elianna Ma-Zepeta": "[Draft] When we're really together, our section sounds like one giant horn. That's the goal every rehearsal.",
+    "Ethan Bergeron": "[Draft] Every time we play The Way We Do Anything..., I think about how far we've come since August.",
+    "Neha Murali": "[Draft] I just hope we make Walsh proud today.",
+    "Aaryesh Dasgupta": "[Draft] Bass trombone is all about that big, warm sound at the bottom. I love feeling it through the floor.",
+    "Prisha Gupta": "[Draft] Ogres and Goblins is the most fun piece to play. You'll see why!",
+    "Eli Shadle": "[Draft] Our slide positions had to be perfect for Frequency. We worked on it for weeks.",
+    "Sevi Cochran": "[Draft] This is the coolest thing I've ever gotten to do, and I get to do it with my friends.",
+    "Rishi Kotha": "[Draft] I learned to never give up on a hard passage. Eventually, it clicks.",
+    "Miles Ledgerwood": "[Draft] Thank you to our directors and lesson teachers for believing in us.",
+    "Aryav Bheemreddy": "[Draft] Euphonium might be the most underrated instrument in band. Listen for us!",
+    "Aiden Kim": "[Draft] Playing at Midwest feels like the big game, except everyone's on the same team.",
+    "Senuka Abeysinghe": "[Draft] The best part of this year was watching the whole band get better together.",
+    "August Power": "[Draft] Tubas are the heartbeat of the band. If we're steady, everybody's steady.",
+    "Sofia Chaves de Araujo": "[Draft] Carrying a tuba around Chicago is a workout, but it's worth it.",
+    "Ethan Fisher": "[Draft] I'm going to remember this performance for the rest of my life.",
+    "Darius Alagar": "[Draft] I love the moment at the end of a piece when the sound is still ringing and nobody moves.",
+    "Adam Haas": "[Draft] Percussion gets to play the coolest instruments. Wait until you hear the sound effects in Ogres and Goblins.",
+    "Irene Renjith": "[Draft] Frequency starts with percussion, so we set the groove for the whole band. No pressure!",
+    "Adrian Meono-Monsivais": "[Draft] Moving all of our equipment is half the job. Playing it is the best half.",
+    "Niyanth Raghuram": "[Draft] Counting rests is a skill too, and I've gotten really good at it this year.",
+    "Euisung Jung": "[Draft] The mallet parts in Rozana are so delicate. I hope people listen closely.",
+    "Leo Dumapat": "[Draft] Playing at Midwest is something I'll be telling people about for the rest of my life.",
+    "William Wood": "[Draft] Our percussion section works like a team. Everyone knows exactly where they need to be.",
+    "Avery Tyler": "[Draft] I hope the audience can feel how much fun we're having up here.",
+  },
+  staffBios: {
+    "Beth Behning": "[Draft] Beth Behning is a flutist and teacher in the Austin area who has coached Walsh flute students for many years. She focuses on a beautiful, centered tone and strong fundamentals, and her students regularly perform in region bands and at solo and ensemble contests.",
+    "Ji Soo Yoon": "[Draft] Ji Soo Yoon is a flutist who performs with chamber groups and orchestras throughout Central Texas. She loves helping young players find their own voice on the instrument and builds every lesson around tone, technique, and musical expression.",
+    "Danny Cruz": "[Draft] Danny Cruz is an oboist and reed maker who teaches double-reed students across Round Rock ISD. He helps each student build a reliable reed and a confident sound, and he enjoys watching young oboists grow into leaders of their bands.",
+    "Daniel Zaldana": "[Draft] Daniel Zaldana is a bassoonist who performs regularly in the Austin area. He has taught Walsh bassoonists for several seasons, guiding them from their very first notes to region and all-state audition music.",
+    "Sam Spidle": "[Draft] Sam Spidle is a clarinetist and educator who teaches a large private studio in Round Rock. Sam's lessons focus on clean technique, a dark and resonant sound, and the practice habits that help students succeed long after middle school.",
+    "Kevin Gibbs": "[Draft] Kevin Gibbs is a saxophonist who performs in both classical and jazz settings. He brings that versatility to his lessons, helping Walsh saxophonists develop a flexible sound, solid technique, and a love of improvisation.",
+    "Dustin Hunter": "[Draft] Dustin Hunter is a saxophonist and teacher who has worked with Walsh students for several years. He is known for patient, encouraging lessons and for helping students prepare confidently for auditions and solo performances.",
+    "Gilbert Elorreaga": "[Draft] Gilbert Elorreaga is a trumpeter who has performed across Texas in orchestras, jazz bands, and Latin ensembles. He teaches Walsh trumpet students the fundamentals of endurance, range, and a bright, singing sound.",
+    "Dr. Emily Tourgeman": "[Draft] Dr. Emily Tourgeman is a trumpeter, educator, and active performer in Central Texas. Her teaching blends a performer's perspective with thoughtful pedagogy, and she loves helping students discover what they are capable of.",
+    "Eileen Kane": "[Draft] Eileen Kane is a horn player who performs with orchestras and chamber ensembles in the Austin area. She has helped build the Walsh horn section into one of the strongest in the region, one student at a time.",
+    "Alex Doolittle": "[Draft] Alex Doolittle is a low brass specialist who teaches trombone, euphonium, and tuba students throughout Round Rock ISD. His lessons emphasize a full, relaxed sound and efficient air, the foundation of every great low brass player.",
+    "Ian Vinciguerra": "[Draft] Ian Vinciguerra is a trombonist who performs regularly in orchestral and commercial settings. He enjoys helping young trombonists develop smooth slide technique and the confidence to play out with a big, beautiful sound.",
+    "Miguel Gonzales": "[Draft] Miguel Gonzales is a euphonium player and educator who has taught Walsh students for several years. He is passionate about lyrical playing and helps each student find the singing quality that makes the euphonium special.",
+    "Zach Bixler": "[Draft] Zach Bixler is a tubist who performs with ensembles across Central Texas. He teaches Walsh tuba students to be the steady, resonant foundation that every band depends on.",
+    "Jane Botkin": "[Draft] Jane Botkin is a percussionist and teacher with deep experience in concert, mallet, and marching percussion. She has guided many Walsh percussionists to region and all-state honors and helped prepare the program's award-winning percussion ensembles.",
+    "Conor Nolan": "[Draft] Conor Nolan is a percussionist who performs in orchestral, chamber, and contemporary settings. He works with Walsh percussionists on snare, mallets, and timpani, with a focus on precision, musicality, and good practice habits.",
+  },
+};
+
 /* ---------- helpers shared by all drafts ---------- */
 window.PROGRAM_UTIL = {
   initials(name) {
@@ -418,7 +519,7 @@ window.PROGRAM_UTIL = {
       name, instrument: d.instrumentLabel || instrument,
       grade: d.grade || null,
       photo: d.photo || "",
-      quote: d.quote || `[Placeholder quote — a sentence or two from ${first} about what playing at Midwest means to them.]`,
+      quote: d.quote || (window.PROGRAM.mock || {}).studentQuotes?.[name] || `[Placeholder quote — a sentence or two from ${first} about what playing at Midwest means to them.]`,
       quotePlaceholder: !d.quote,
     };
   },
@@ -427,9 +528,9 @@ window.PROGRAM_UTIL = {
     return {
       ...t,
       role: `${t.instrument} · Private Lesson Teacher`,
-      bio: t.bio || `[Placeholder bio] ${t.name} teaches private ${t.instrument.toLowerCase()} lessons for Walsh Band students.\n\n[Add their degrees, performing experience, ensembles, and how many years they have taught at Walsh.]`,
+      bio: t.bio || (window.PROGRAM.mock || {}).staffBios?.[t.name] || `[Placeholder bio] ${t.name} teaches private ${t.instrument.toLowerCase()} lessons for Walsh Band students.\n\n[Add their degrees, performing experience, ensembles, and how many years they have taught at Walsh.]`,
       bioPlaceholder: !t.bio,
-      link: t.link || "#",
+      link: t.link || "",
       linkLabel: t.linkLabel || "Studio website",
       linkPlaceholder: !t.link,
     };

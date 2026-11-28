@@ -266,7 +266,7 @@
       ${o.teaches ? `<div style="color:var(--muted);font-size:14px">${e(o.teaches)}</div>` : ""}
       ${o.quote ? `<div class="label">In their words</div><div class="quote">${e(o.quote)}</div>` : ""}
       ${o.bio ? `<div class="label">Biography</div><div class="prose">${U.paras(o.bio)}</div>` : ""}
-      ${o.link ? `<a class="biolink" href="${e(o.link)}">${e(o.linkLabel || "Website")} ↗${o.linkPlaceholder ? ' <span class="ph">mock link</span>' : ""}</a>` : ""}`);
+      ${o.link ? `<a class="biolink" href="${e(o.link)}">${e(o.linkLabel || "Website")} ↗</a>` : ""}`);
   }
 
   document.addEventListener("click", ev => {

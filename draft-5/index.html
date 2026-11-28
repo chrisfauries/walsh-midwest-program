@@ -402,7 +402,7 @@
     if (sf) {
       const t = U.staff(P.lessonStaff[+sf.dataset.staff]);
       return open(`<div class="head"><div class="k">${e(t.role)}</div><h2>${e(t.name)}</h2></div>
-        <div class="body"><img class="pimg" alt="" src="${PH.photoFor(t, PAL)}"><h4>Biography</h4>${U.paras(t.bio)}<a class="biolink" href="${e(t.link)}">${e(t.linkLabel)} ↗</a>${t.linkPlaceholder ? ' <span class="ph">mock link</span>' : ""}</div>`);
+        <div class="body"><img class="pimg" alt="" src="${PH.photoFor(t, PAL)}"><h4>Biography</h4>${U.paras(t.bio)}${t.link ? `<a class="biolink" href="${e(t.link)}">${e(t.linkLabel)} ↗</a>` : ""}</div>`);
     }
   });
 })();

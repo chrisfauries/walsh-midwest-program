@@ -302,7 +302,7 @@
     const t = U.staff(P.lessonStaff[i]);
     sheet.innerHTML = `<div class="grab"></div>
       <div class="sheet-head"><img alt="" src="${PH.photoFor(t, PAL)}"><div><div class="n">${e(t.role)}</div><h3 id="sheetTitle">${e(t.name)}</h3></div><button class="x" aria-label="Close">×</button></div>
-      <div class="sheet-body">${U.paras(t.bio)}<a class="biolink" href="${e(t.link)}">${e(t.linkLabel)} ↗</a>${t.linkPlaceholder ? ' <span class="ph">mock link</span>' : ""}</div>`;
+      <div class="sheet-body">${U.paras(t.bio)}${t.link ? `<a class="biolink" href="${e(t.link)}">${e(t.linkLabel)} ↗</a>` : ""}</div>`;
   }
   const open = () => document.body.classList.add("open");
   const close = () => document.body.classList.remove("open");
