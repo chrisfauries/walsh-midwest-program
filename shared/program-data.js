@@ -34,7 +34,7 @@ window.PROGRAM = {
     placeholder: true,
     heading: "Welcome to Chicago",
     body: "[Draft] Thank you for joining us for this once-in-a-lifetime performance. Being invited to perform at The Midwest Clinic is one of the highest honors a school band can receive, and these students have earned every moment on this stage through thousands of hours of practice, sectionals, and Friday rehearsals. This is the second time in its history that the Walsh Honor Band has performed at The Midwest Clinic. We are so proud of them — and so grateful to the families, teachers, and community who made this trip possible.",
-    signedBy: "Jennifer Bergeron, Stone Wang & Zachary Glaser",
+    signedBy: "Jennifer Bergeron, Stone Wang, Zachary Glaser & Chris Fauries",
   },
 
   // ---- Program order (10 pieces) ----------------------------------------
@@ -264,6 +264,17 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
       quote: "[Draft] Every rehearsal, these musicians showed up curious and ready to work. I am so proud of who they have become, on and off the stage.",
       quotePlaceholder: true,
     },
+    {
+      name: "Chris Fauries",
+      role: "Percussion Director",
+      photo: "images/staff/chris-fauries.webp",
+      teaches: "Percussion · all Walsh bands",
+      bio: `[Draft] Chris Fauries is the Percussion Director at Walsh Middle School, where he works with percussionists in every Walsh band and coaches the program's percussion ensembles.
+
+[Draft] Add a few sentences about your background: where you studied, performing and teaching experience, and how long you have been part of the Walsh Band family.`,
+      quote: "[Draft] Percussion is a team sport. Watching these students lock in together, and lift the whole band with them, is the best part of my job.",
+      quotePlaceholder: true,
+    },
   ],
 
   // ---- Private lesson staff (from the Fall Concert program) -------------
@@ -318,7 +329,7 @@ An invitation to perform at The Midwest Clinic begins with a recording — and t
 Many of you have moved on to high school bands, and we hope you know you are still part of this one. The musicians performing today are standing on the foundation you built.
 
 Thank you for your hard work, your kindness to each other, and your belief in what we could do together. We are so proud of you.`,
-    signedBy: "[Draft] Jennifer Bergeron, Stone Wang & Zachary Glaser",
+    signedBy: "[Draft] Jennifer Bergeron, Stone Wang, Zachary Glaser & Chris Fauries",
     placeholder: true,
   },
 
@@ -401,6 +412,31 @@ Thank you for your hard work, your kindness to each other, and your belief in wh
     P.students[name] = Object.assign({ photo: `images/students/${photos[name]}.webp`, photoConfirmed: true }, P.students[name] || {});
   });
 })();
+
+/* Real student quotes (Midwest Program Quote form, Nov 25–28, 2026). Still marked [Draft] until approved. */
+const REAL_QUOTES = {
+  "Gabriel Zhang": "[Draft] Performing at the Midwest Clinic is an absolute wonder to me, and honor band has been really fun and engaging. I've put in a lot of hard work into band and I think it's been paying off really well. I couldn't be happier to be in this amazing band!",
+  "Leo Dumapat": "[Draft] Hard work pays off, with amazing satisfaction.",
+  "Aiden Kim": "[Draft] Its such a wonderful experience to perform at the Midwest Clinic!",
+  "Amelie Pribadi": "[Draft] For me, music is such an important part of my life and it's one of the ways I can express feelings and emotions. Being able to share our music and play at Midwest is a great honor, and to be able to convey the story of each piece we play together.",
+  "Senuka Abeysinghe": "[Draft] Going into middle school, one of my biggest goals was to be in the Walsh Honor Band and I couldn't be happier to be in such a great band and have the chance to perform at the Midwest Clinic. Performing at the Midwest Clinic is an absolute dream and it shows that the hard work I have put into playing my instrument really has paid off.",
+  "Jake Hwang": "[Draft] This once-in-a-lifetime opportunity to perform at the Midwest Clinic has shown me what it feels like to work really hard for something I truly want to achieve.",
+  "Navni Prasad": "[Draft] Playing at The Midwest Clinic means to me that teamwork and dedication can lead to amazing opportunities and experiences, even if it seems impossible at such a young age!",
+  "Laura Zhao": "[Draft] The Midwest Clinic isn't just a concert, it's the mirror of every tough rehearsal, every early morning sectional, and every measure we have truly perfected together.",
+  "Elianna Ma-Zepeta": "[Draft] Being in the Walsh band is such an honor and a joy! I'm so grateful I get the opportunity to perform with all these wonderful people, band is truly where the magic happens!",
+  "Aidan Vu": "[Draft] The Midwest clinic is going to be really special to me, because it shows that us, as a middle school band, are one of the best in the world, and that we get to be right up there with the big leagues.",
+  "Sofia Chaves de Araujo": "[Draft] This brand new opportunity to play in Chicago is an extraordinary opportunity for all of the 2026-2027 Honor Band students. Let's show off our dedication to this!",
+  "Niki Karthikeyan": "[Draft] Everything happens for a reason, and all the hours of practicing will lead to this amazing moment!",
+  "Nancy Liu": "[Draft] Playing these remarkable pieces alongside such amazing musicians onstage would not only create lasting memories but also make me feel I have a purpose in life. This one-of-a-kind experience is an open door to a whole world of musical journeys, and I will commit to delivering my finest performance and step through that door satisfied, knowing I�ve left proof of living at all.",
+  "Everett Platt": "[Draft] The experience of playing in the Walsh Honor Band is just phenomenal. We work hard and we support each other every day, and it's an amazing environment for growth and learning. Everyone knows everyone, the band directors are out of this world, and we can't have any better opportunities to showcase our musicianship than the Midwest Clinic! I love creating and telling stories through music with my friends and it's just amazing!",
+  "SJ Kuk": "[Draft] Performing at the Midwest Clinic, I think, is a great opportunity as an individual and as a group to show the world how we make music together.",
+  "Ana Luisa Salcedo": "[Draft] The band experience has been one of the best experiences of my life. I feel so fortunate to have abled to join the Walsh Honor Band this year. I hope to experience the same feeling again in my life!",
+  "Zlata Karmalitova": "[Draft] I will be forever grateful for all the wonderful things I get to experience in this program, all the new friends, the most amazing music, and people we get to meet! This experience is just so meaningful in so many ways to me! It really brought me through my highest highs and my lowest lows, it just takes my mind off all the negative moments in my life. #Aquaphor!",
+  "Hasini Hewa-Kasakarage": "[Draft] You never really understand what it's like to be in this program until you become a part of it and its legacy. We have made so many new friendships and amazing memories together in preparation for this concert, which makes me so thankful for this opportunity to play on the Midwest stage, as well as for the weeks of work that got us there.",
+  "Irene Renjith": "[Draft] Going to Midwest is a huge accomplishment, and all of us in Honor Band got to do this not just because we're talented, but because we have worked so hard towards this. I'm so lucky to get to be a part of the band program, and I'm looking forward to the performance!",
+  "Eli Shadle": "[Draft] Being invited has been a tremendous honor, and I�m proud to be part of this group who has worked so hard to get here.",
+};
+Object.entries(REAL_QUOTES).forEach(([n, quote]) => { window.PROGRAM.students[n] = Object.assign(window.PROGRAM.students[n] || {}, { quote }); });
 
 /* Students who play more than their roster instrument (shown on their card) */
 Object.assign(window.PROGRAM.students["Yuno Mishina"], { instrumentLabel: "Soprano & Alto Saxophone" });

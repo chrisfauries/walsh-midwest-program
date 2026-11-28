@@ -89,7 +89,7 @@
   .shot figcaption { padding: 0 20px 12px; }
   .shot figcaption b { font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 1; display: inline-block; border-bottom: 3px solid var(--c); padding-bottom: 4px; }
   .faces { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 14px 10px; }
-  .faces button { background: none; border: 0; padding: 0; cursor: pointer; text-align: center; }
+  .faces button { align-self: start; background: none; border: 0; padding: 0; cursor: pointer; text-align: center; }
   .faces img { width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; border: 2.5px solid var(--c); }
   .faces .nm { display: block; font-size: 12px; line-height: 1.2; margin-top: 6px; font-weight: 600; }
 
@@ -112,7 +112,7 @@
 
   /* lesson staff (large headshots like Draft 5) */
   .staff { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 12px; }
-  .staff button { background: none; border: 0; padding: 0; cursor: pointer; text-align: center; }
+  .staff button { align-self: start; background: none; border: 0; padding: 0; cursor: pointer; text-align: center; }
   .staff img { width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 20%; box-shadow: 0 0 0 2px var(--night), 0 0 0 4px var(--sc); }
   .staff b { display: block; font-size: 13px; line-height: 1.2; margin-top: 9px; }
   .staff small { display: block; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
@@ -163,7 +163,7 @@
   .student blockquote { font-family: var(--serif); font-style: italic; font-size: 21px; line-height: 1.35; margin: 18px 0 0; padding: 14px 16px; background: rgba(0,0,0,.2); border-radius: 12px; color: #fff; }
   /* people (directors, lesson staff) */
   dialog.person { background: var(--night-2); color: #fff; box-shadow: inset 0 0 0 1px var(--line); }
-  .person .photo { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 20%; border-bottom: 5px solid var(--c); }
+  .person .photo { width: 100%; aspect-ratio: 4 / 5; max-height: 62svh; object-fit: cover; object-position: 50% 0%; border-bottom: 5px solid var(--c); }
   .person .in { padding: 22px 24px 28px; }
   .person h3 { font-family: var(--serif); font-weight: 400; font-size: 38px; line-height: 1; margin: 0 0 6px; }
   .person .role { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
@@ -205,7 +205,7 @@
 
     /* directors: one row */
     .dirs { gap: 24px; }
-    .dirs button { width: calc(33.333% - 16px); max-width: 260px; }
+    .dirs button { width: calc(25% - 18px); max-width: 240px; }
     .dirs b { font-size: 27px; }
 
     /* lesson staff: four across */
@@ -235,6 +235,7 @@
     .shot figcaption b { font-size: 40px; }
     .shot img { border-radius: 14px; box-shadow: 0 24px 50px -28px rgba(0,0,0,.8); }
     .faces { margin-top: 0; padding-top: 54px; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 20px 14px; }
+    .faces[data-n="4"] { grid-template-columns: repeat(2, minmax(0, 150px)); justify-content: center; }
     .faces .nm { font-size: 13.5px; margin-top: 8px; }
 
   }
@@ -258,10 +259,11 @@
 
   // Five theme colors. Teal (percussion) folds into green for this draft.
   const FIVE = { gold: "#D2A93A", purple: "#6B3FA0", blue: "#2D5BD0", green: "#13804F", red: "#C4153A" };
-  const ORDER = ["gold", "purple", "blue", "green", "red"];
+  const ORDER = ["gold", "blue", "purple", "green", "red"];   // piece colors cycle in this order (Pale Blue Dot, No. 7, lands on blue)
+  const STRIPE = ["blue", "purple", "red", "gold", "green"];  // stripe order: red sits between warm colors so it doesn't "float"
   const col = inst => FIVE[P.sectionColor[inst] === "teal" ? "green" : P.sectionColor[inst]] || FIVE.gold;
   const cyc = i => FIVE[ORDER[i % 5]];
-  const stripe = (w) => `<div class="stripe"${w ? ` style="width:${w}"` : ""} aria-hidden="true">${ORDER.map(k => `<i style="background:${FIVE[k]}"></i>`).join("")}</div>`;
+  const stripe = (w) => `<div class="stripe"${w ? ` style="width:${w}"` : ""} aria-hidden="true">${STRIPE.map(k => `<i style="background:${FIVE[k]}"></i>`).join("")}</div>`;
   // faint hand-drawn-style swirls + fine grain for the background
   const svg = x => `url("data:image/svg+xml,${encodeURIComponent(x)}")`;
   const SW = [
@@ -274,9 +276,9 @@
     ["gold",   "M-20 260c50 20 60 70 30 100"],
     ["purple", "M150 500c20-50 80-60 110-30"]
   ];
-  document.documentElement.style.setProperty("--swirls", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" fill="none" stroke-width="1.6" stroke-linecap="round" opacity=".2">${SW.map(([k, d]) => `<path d="${d}" stroke="${FIVE[k]}"/>`).join("")}</svg>`));
+  document.documentElement.style.setProperty("--swirls", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" fill="none" stroke-width="2.2" stroke-linecap="round" opacity=".2">${SW.map(([k, d]) => `<path d="${d}" stroke="${FIVE[k]}"/>`).join("")}</svg>`));
   document.documentElement.style.setProperty("--grain", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter><rect width="180" height="180" filter="url(#n)"/></svg>`));
-  document.documentElement.style.setProperty("--five", `linear-gradient(90deg, ${ORDER.map((k, i) => `${FIVE[k]} ${i * 20}% ${(i + 1) * 20}%`).join(", ")})`);
+  document.documentElement.style.setProperty("--five", `linear-gradient(90deg, ${STRIPE.map((k, i) => `${FIVE[k]} ${i * 20}% ${(i + 1) * 20}%`).join(", ")})`);
   const nn = i => String(i + 1).padStart(2, "0");
   const ph = f => f ? ' <span class="ph">draft</span>' : "";
   const head = (k, title) => `<div class="head">${k ? `<div class="k">${k}</div>` : ""}<h2>${title}</h2>${stripe()}</div>`;
@@ -317,7 +319,7 @@
       ${P.sectionPhotos.map(g => { const cc = col(g.instruments[0]); return `
         <div class="group" style="--c:${cc}">
           <figure class="shot"><figcaption><b>${e(g.title)}</b></figcaption><img alt="${e(g.title)} section photo" loading="lazy" src="${PH.section(g)}"></figure>
-          <div class="faces">${g.rows.flatMap(([, names]) => names).map(n => { const inst = U.instrumentOf(n), st = U.student(n, inst); return `<button data-student="${e(n)}" data-inst="${e(inst)}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(st, PAL, { fontSize: 40, initialsY: 100 })}"></span><span class="nm">${e(n)}</span></button>`; }).join("")}</div>
+          <div class="faces" data-n="${U.photoOrder(g).length}">${g.rows.flatMap(([, names]) => names).map(n => { const inst = U.instrumentOf(n), st = U.student(n, inst); return `<button data-student="${e(n)}" data-inst="${e(inst)}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(st, PAL, { fontSize: 40, initialsY: 100 })}"></span><span class="nm">${e(n)}</span></button>`; }).join("")}</div>
         </div>`; }).join("")}
     </section>
 
@@ -325,7 +327,7 @@
       ${head("Walsh Band Staff", "Directors")}
       <p class="tip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.5V3.25a1.25 1.25 0 0 1 2.5 0V7.5l3.1.7a1.6 1.6 0 0 1 1.2 1.85l-.6 3.2a1.6 1.6 0 0 1-1.6 1.25H7.6a1.6 1.6 0 0 1-1.3-.67L3.7 10.3a1.1 1.1 0 0 1 1.6-1.5z"/></svg>Tap a director to read their bio</p>
       <div class="dirs">${P.directors.map((d, i) => `
-        <button data-director="${i}" style="--dc:${[FIVE.gold, FIVE.purple, FIVE.blue][i % 3]}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(d, PAL)}"></span><b>${e(d.name)}</b><small>${e(d.role)}</small></button>`).join("")}
+        <button data-director="${i}" style="--dc:${[FIVE.gold, FIVE.purple, FIVE.blue, FIVE.green][i % 4]}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(d, PAL)}"></span><b>${e(d.name)}</b><small>${e(d.role)}</small></button>`).join("")}
       </div>
     </section>
 
