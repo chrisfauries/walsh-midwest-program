@@ -91,7 +91,9 @@
   .faces { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 14px 10px; }
   .faces button { align-self: start; background: none; border: 0; padding: 0; cursor: pointer; text-align: center; }
   .faces img { width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; border: 2.5px solid var(--c); }
-  .faces .nm { display: block; font-size: 12px; line-height: 1.2; margin-top: 6px; font-weight: 600; }
+  .faces .nm .f, .faces .nm .l { display: block; }
+  .faces .nm .long { white-space: nowrap; font-size: .86em; letter-spacing: -.01em; margin: 0 -10px; }
+  .faces .nm { display: block; overflow-wrap: anywhere; font-size: 12px; line-height: 1.2; margin-top: 6px; font-weight: 600; }
 
   /* tappable photos: press feedback */
   .pic { position: relative; display: block; }
@@ -279,6 +281,9 @@
   document.documentElement.style.setProperty("--swirls", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" fill="none" stroke-width="2.2" stroke-linecap="round" opacity=".2">${SW.map(([k, d]) => `<path d="${d}" stroke="${FIVE[k]}"/>`).join("")}</svg>`));
   document.documentElement.style.setProperty("--grain", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter><rect width="180" height="180" filter="url(#n)"/></svg>`));
   document.documentElement.style.setProperty("--five", `linear-gradient(90deg, ${STRIPE.map((k, i) => `${FIVE[k]} ${i * 20}% ${(i + 1) * 20}%`).join(", ")})`);
+  // student labels: first name / last name, always two lines
+  const TWO_WORD_FIRST = ["Ana Luisa"];
+  const twoLine = n => { const f = TWO_WORD_FIRST.find(x => n.startsWith(x + " ")) || n.split(" ")[0]; const l = n.slice(f.length + 1); return `<span class="f">${e(f)}</span><span class="l${l.length > 11 ? " long" : ""}">${e(l)}</span>`; };
   const nn = i => String(i + 1).padStart(2, "0");
   const ph = f => f ? ' <span class="ph">draft</span>' : "";
   const head = (k, title) => `<div class="head">${k ? `<div class="k">${k}</div>` : ""}<h2>${title}</h2>${stripe()}</div>`;
@@ -319,7 +324,7 @@
       ${P.sectionPhotos.map(g => { const cc = col(g.instruments[0]); return `
         <div class="group" style="--c:${cc}">
           <figure class="shot"><figcaption><b>${e(g.title)}</b></figcaption><img alt="${e(g.title)} section photo" loading="lazy" src="${PH.section(g)}"></figure>
-          <div class="faces" data-n="${U.photoOrder(g).length}">${g.rows.flatMap(([, names]) => names).map(n => { const inst = U.instrumentOf(n), st = U.student(n, inst); return `<button data-student="${e(n)}" data-inst="${e(inst)}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(st, PAL, { fontSize: 40, initialsY: 100 })}"></span><span class="nm">${e(n)}</span></button>`; }).join("")}</div>
+          <div class="faces" data-n="${U.photoOrder(g).length}">${g.rows.flatMap(([, names]) => names).map(n => { const inst = U.instrumentOf(n), st = U.student(n, inst); return `<button data-student="${e(n)}" data-inst="${e(inst)}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(st, PAL, { fontSize: 40, initialsY: 100 })}"></span><span class="nm">${twoLine(n)}</span></button>`; }).join("")}</div>
         </div>`; }).join("")}
     </section>
 
