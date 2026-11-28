@@ -5,7 +5,7 @@
  * Anything with `placeholder: true` (or text in [brackets]) is mock
  * copy and needs to be replaced with verified information.
  *
- * Photos: set `photo: "images/whatever.jpg"` (path relative to the site
+ * Photos: set `photo: "images/whatever.webp"` (path relative to the site
  * root) on any person/piece/band entry. When `photo` is empty, each draft
  * falls back to a generated placeholder graphic.
  */
@@ -43,7 +43,7 @@ window.PROGRAM = {
     {
       title: "Crosswalk",
       composer: "Dennis Llinás",
-      composerPhoto: "images/composers/dennis-llinas.jpg",
+      composerPhoto: "images/composers/dennis-llinas.webp",
       duration: "",
       placeholder: true,
       description: "[Draft] A bright, kinetic opener that captures the rush of a busy city intersection — overlapping rhythms, bold brass, and a melody that keeps darting through the traffic.",
@@ -53,7 +53,7 @@ window.PROGRAM = {
     {
       title: "Dystopia",
       composer: "Jay Coles",
-      composerPhoto: "images/composers/jay-coles.jpg",
+      composerPhoto: "images/composers/jay-coles.webp",
       duration: "≈ 2½ min",
       description: "Dystopia is a dark and brooding musical exploration of a nation severely damaged by a long war. Filled with driving rhythms, blazing dissonances, and rapid-fire tuttis, it places the musicians at the center of the ruin, where everyone plays a part in the final escape. Inspired by blockbuster dystopian film trilogies, it tells the story of a society working together to survive and rebuild — a musical toast to the idea of working together to break free.",
       composerBio: "[Draft] Jay Coles writes music for young bands that is unique yet accessible, and has quickly become one of the most-played new voices in the concert band world. Dystopia, published by C. Alan Publications, was selected as a 2017–18 J.W. Pepper Editor's Choice.",
@@ -63,7 +63,7 @@ window.PROGRAM = {
     {
       title: "Rozana",
       composer: "Reena Esmail",
-      composerPhoto: "images/composers/reena-esmail.jpg",
+      composerPhoto: "images/composers/reena-esmail.webp",
       duration: "",
       placeholder: true,
       description: "Clear phrasing and imaginative use of color define this expressive work. Its transparent textures and rich harmonic language let the band focus on musical shaping, balance, and tone — music that sounds mature, confident, and deeply expressive. [Draft] “Rozana” means “daily” in Hindi and Urdu, and the piece reflects on the quiet beauty found in small, everyday moments.",
@@ -74,7 +74,7 @@ window.PROGRAM = {
     {
       title: "Ogres and Goblins and Trolls, Oh My!",
       composer: "Julie Giroux",
-      composerPhoto: "images/composers/julie-giroux.jpg",
+      composerPhoto: "images/composers/julie-giroux.webp",
       duration: "≈ 4 min",
       description: "Commissioned by Dan Bassett and the South Florida Pride Concert Band, this is Halloween-style music in the spirit of Grieg's “In the Hall of the Mountain King.” Giroux started with her favorite gaming characters — ogres, goblins and trolls — and heard how the words fit the rhythm of “Lions and Tigers and Bears, Oh My!” In her words: “It has several great sound effects that involve everybody in the band, crazy fun melodies, and you never know what is coming next.”",
       composerBio: "[Draft] Julie Giroux is an American composer and orchestrator whose career began in film and television scoring. She has written well over a hundred works for wind band, published through her own company, Giroux Music, and her music is performed by ensembles of every level around the world.",
@@ -84,7 +84,7 @@ window.PROGRAM = {
     {
       title: "Simple Suite",
       composer: "Tyler S. Grant",
-      composerPhoto: "images/composers/tyler-s-grant.jpg",
+      composerPhoto: "images/composers/tyler-s-grant.webp",
       duration: "",
       description: "A four-movement suite — Intrada, Dance, Song, and March — that moves from a bright fanfare to a lilting 6/8 dance, a lyrical song, and finally a brisk march. Simple Suite won the 2026 Barbara Buehlman Prize for Composition, presented by The Midwest Clinic, and was commissioned by a consortium of bands led by Jared Brockmeyer.",
       composerBio: "[Draft] Tyler S. Grant is an internationally recognized composer, arranger, conductor, and clinician of music for concert bands, orchestras, and chamber ensembles of all levels. His music appears regularly on region and all-state programs and Editor's Choice lists, and has been performed at The Midwest Clinic, Carnegie Hall, and the Macy's Thanksgiving Day Parade. He credits his mentor Brian Balmages as pivotal to his success.",
@@ -94,7 +94,7 @@ window.PROGRAM = {
     {
       title: "Frequency",
       composer: "Minoo Dixon",
-      composerPhoto: "images/composers/minoo-dixon.jpg",
+      composerPhoto: "images/composers/minoo-dixon.webp",
       duration: "≈ 4 min",
       description: "Minimalist techniques fuel this engaging work: gradually layered percussion establishes a compelling groove that immediately draws listeners in. Repetition stays purposeful as evolving texture and color keep the music moving forward with momentum, focus, and drive.",
       composerBio: "[Draft] Minoo Dixon (b. 1999) is an Asian-American composer recognized by ASCAP and the National Federation of Music Clubs, writing exciting music meant to be enjoyed by performers and audience alike. He grew up in Suwanee, Georgia, studied at Berklee College of Music, and earned his composition degree at New England Conservatory under Michael Gandolfi.",
@@ -104,7 +104,7 @@ window.PROGRAM = {
     {
       title: "Pale Blue Dot",
       composer: "James M. David",
-      composerPhoto: "images/composers/james-m-david.jpg",
+      composerPhoto: "images/composers/james-m-david.webp",
       duration: "≈ 4 min",
       description: "Subtitled “A Song for Carl,” Pale Blue Dot is a tribute to astronomer Carl Sagan and the famous Voyager 1 photograph of Earth. The music follows the spacecraft's journey in two parts: first leaving Earth and breaking beyond the solar system, then looking backward at home in all its fragility. It was commissioned by Dr. Erik Johnson and the Colorado State University Middle School Outreach Ensemble.",
       composerBio: "[Draft] James M. David (b. 1978) is an American composer and professor of music theory and composition at Colorado State University. His works for winds — including Urban Light, Ghosts of the Old Year, and Two-Lane Blacktop — are performed widely, and he has described Pale Blue Dot as his best work for young band to date.",
@@ -114,7 +114,7 @@ window.PROGRAM = {
     {
       title: "Street Music",
       composer: "Aakash Mittal",
-      composerPhoto: "images/composers/aakash-mittal.jpg",
+      composerPhoto: "images/composers/aakash-mittal.webp",
       duration: "",
       placeholder: true,
       description: "Street Music draws on the outdoor ritual and festival music Mittal heard while living in Kolkata, India — the improvised rhythms and sounds of the street woven into a vibrant, rhythmic collage. [Draft] Listen for melodies passed between sections like conversations on a crowded street, over layers of percussion inspired by festival drumming.",
@@ -125,7 +125,7 @@ window.PROGRAM = {
     {
       title: "The Way We Do Anything...",
       composer: "Randall Standridge",
-      composerPhoto: "images/composers/randall-standridge.jpg",
+      composerPhoto: "images/composers/randall-standridge.webp",
       duration: "",
       placeholder: true,
       description: "[Draft] Commissioned by the Walsh Middle School Band for this performance and titled after the Walsh Band motto — “The way we do anything is the way we do everything” — this 2026 work celebrates hard work, attention to detail, and pride in doing things the right way. Standridge also wrote “Affirmation,” which the Walsh Honor Band performed at its first Midwest Clinic appearance in 2021.",
@@ -136,7 +136,7 @@ window.PROGRAM = {
     {
       title: "Dancing in the Sun",
       composer: "Nathan Hervey",
-      composerPhoto: "images/composers/nathan-hervey.jpg",
+      composerPhoto: "images/composers/nathan-hervey.webp",
       duration: "",
       description: "Joyful and uplifting, Dancing in the Sun celebrates the shared human experience of dance. Symphonic and pop influences blend as the music shifts between 4/4 and 3/4 to create a buoyant rhythmic flow, full of syncopation, energetic melodies, and colorful scoring.",
       composerBio: "[Draft] Nathan Hervey is a composer of music for concert band whose works, including Sonic Pathways and Everyday Heroes, are published by Randall Standridge Music and C.L. Barnhouse. His music is known for its bright energy, singable melodies, and parts that let every section of a young band shine.",
@@ -186,13 +186,13 @@ window.PROGRAM = {
       rows: [[null, ["August Power", "Sofia Chaves de Araujo", "Ethan Fisher", "Darius Alagar"]]] },
     { id: "percussion",    title: "Percussion",             instruments: ["Percussion"],
       rows: [["Front row", ["Adam Haas", "Irene Renjith", "Adrian Meono-Monsivais"]], ["Middle row", ["Niyanth Raghuram", "Euisung Jung"]], ["Back row", ["Leo Dumapat", "William Wood", "Avery Tyler"]]] },
-  ].map(g => ({ ...g, photo: `images/sections/${g.id}.jpg` })),
+  ].map(g => ({ ...g, photo: `images/sections/${g.id}.webp` })),
 
   // Second, candid band photo (official Midwest photo shoot)
-  bandPhotoCandid: { photo: "images/band-playground.jpg", caption: "[Draft] “The best part isn't the stage — it's the people standing right next to you.” — Walsh Honor Band student", captionPlaceholder: true },
+  bandPhotoCandid: { photo: "images/band-playground.webp", caption: "[Draft] “The best part isn't the stage — it's the people standing right next to you.” — Walsh Honor Band student", captionPlaceholder: true },
 
   bandPhoto: {
-    photo: "images/full-band.jpg",
+    photo: "images/full-band.webp",
     caption: "[Draft] “Every one of these musicians chose to do the small things well. Today, all of those small things add up to something big.” — Jennifer Bergeron",
     captionPlaceholder: true,
   },
@@ -226,7 +226,7 @@ window.PROGRAM = {
     {
       name: "Jennifer Bergeron",
       role: "Director of Bands",
-      photo: "images/staff/jennifer-bergeron.jpg",
+      photo: "images/staff/jennifer-bergeron.webp",
       teaches: "Honor Band · assists Symphonic & Concert Bands",
       bio: `Jennifer Bergeron is in her twenty-first year of teaching and has been a band director at Walsh Middle School in Round Rock, Texas since 2012.
 
@@ -241,7 +241,7 @@ Ms. Bergeron received her Bachelor of Music Education degree from Louisiana Stat
     {
       name: "Stone Wang",
       role: "Assistant Director of Bands",
-      photo: "images/staff/stone-wang.jpg",
+      photo: "images/staff/stone-wang.webp",
       teaches: "Symphonic Band · assists Honor & Concert Bands",
       bio: `Stone Wang is a Texas native who grew up in Houston. Mr. Wang attended The University of Texas at Austin, where he studied horn under Pat Hughes and received his Bachelor's degree in Music Studies. During his time at UT, he performed in many ensembles including the UT Wind Ensemble under the direction of Jerry Junkin.
 
@@ -254,7 +254,7 @@ Mr. Wang is grateful to be a part of the Walsh Band family and is excited to sha
     {
       name: "Zachary Glaser",
       role: "Assistant Director of Bands",
-      photo: "images/staff/zachary-glaser.jpg",
+      photo: "images/staff/zachary-glaser.webp",
       teaches: "Concert & Intermediate Bands · assists Honor & Symphonic Bands",
       bio: `Zachary Glaser, a native of Salem, Oregon, holds a Bachelor of Music in Trombone Performance from Rice University, where he performed in the Shepherd School Symphony Orchestra under the direction of Larry Rachleff as well as numerous chamber groups in Houston. He earned a Master of Music in Wind Conducting Performance from the University of Oregon.
 
@@ -268,22 +268,22 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
 
   // ---- Private lesson staff (from the Fall Concert program) -------------
   lessonStaff: [
-    { name: "Beth Behning", instrument: "Flute", photo: "images/staff/beth-behning.jpg" },
-    { name: "Ji Soo Yoon", instrument: "Flute", photo: "images/staff/ji-soo-yoon.jpg" },
-    { name: "Danny Cruz", instrument: "Oboe", photo: "images/staff/danny-cruz.png" },
-    { name: "Daniel Zaldana", instrument: "Bassoon", photo: "images/staff/daniel-zaldana.jpg" },
-    { name: "Sam Spidle", instrument: "Clarinet", photo: "images/staff/sam-spidle.jpg" },
-    { name: "Kevin Gibbs", instrument: "Saxophone", photo: "images/staff/kevin-gibbs.jpg" },
-    { name: "Dustin Hunter", instrument: "Saxophone", photo: "images/staff/dustin-hunter.jpg" },
-    { name: "Gilbert Elorreaga", instrument: "Trumpet", photo: "images/staff/gilbert-elorreaga.jpg" },
-    { name: "Dr. Emily Tourgeman", instrument: "Trumpet", photo: "images/staff/emily-tourgeman.jpg" },
-    { name: "Eileen Kane", instrument: "Horn", photo: "images/staff/eileen-kane.jpg" },
-    { name: "Alex Doolittle", instrument: "Trombone & Low Brass", photo: "images/staff/alex-doolittle.jpg" },
-    { name: "Ian Vinciguerra", instrument: "Trombone", photo: "images/staff/ian-vinciguerra.jpg" },
-    { name: "Miguel Gonzales", instrument: "Euphonium", photo: "images/staff/miguel-gonzales.png" },
-    { name: "Zach Bixler", instrument: "Tuba", photo: "images/staff/zach-bixler.jpg" },
-    { name: "Jane Botkin", instrument: "Percussion", photo: "images/staff/jane-botkin.png" },
-    { name: "Conor Nolan", instrument: "Percussion", photo: "images/staff/conor-nolan.jpg" },
+    { name: "Beth Behning", instrument: "Flute", photo: "images/staff/beth-behning.webp" },
+    { name: "Ji Soo Yoon", instrument: "Flute", photo: "images/staff/ji-soo-yoon.webp" },
+    { name: "Danny Cruz", instrument: "Oboe", photo: "images/staff/danny-cruz.webp" },
+    { name: "Daniel Zaldana", instrument: "Bassoon", photo: "images/staff/daniel-zaldana.webp" },
+    { name: "Sam Spidle", instrument: "Clarinet", photo: "images/staff/sam-spidle.webp" },
+    { name: "Kevin Gibbs", instrument: "Saxophone", photo: "images/staff/kevin-gibbs.webp" },
+    { name: "Dustin Hunter", instrument: "Saxophone", photo: "images/staff/dustin-hunter.webp" },
+    { name: "Gilbert Elorreaga", instrument: "Trumpet", photo: "images/staff/gilbert-elorreaga.webp" },
+    { name: "Dr. Emily Tourgeman", instrument: "Trumpet", photo: "images/staff/emily-tourgeman.webp" },
+    { name: "Eileen Kane", instrument: "Horn", photo: "images/staff/eileen-kane.webp" },
+    { name: "Alex Doolittle", instrument: "Trombone & Low Brass", photo: "images/staff/alex-doolittle.webp" },
+    { name: "Ian Vinciguerra", instrument: "Trombone", photo: "images/staff/ian-vinciguerra.webp" },
+    { name: "Miguel Gonzales", instrument: "Euphonium", photo: "images/staff/miguel-gonzales.webp" },
+    { name: "Zach Bixler", instrument: "Tuba", photo: "images/staff/zach-bixler.webp" },
+    { name: "Jane Botkin", instrument: "Percussion", photo: "images/staff/jane-botkin.webp" },
+    { name: "Conor Nolan", instrument: "Percussion", photo: "images/staff/conor-nolan.webp" },
   ],
   lessonStaffIntro: "[Draft] Our wonderful team of private lesson teachers hold bachelor's, master's, and doctoral degrees from some of the best music institutions in America, including The Juilliard School, The University of Texas, The University of Michigan, Indiana University, Yale University, Louisiana State University, and more.",
   lessonStaffBioPlaceholder: "[Draft] A short paragraph about this teacher's background, performing career, and how long they have taught Walsh students.",
@@ -308,7 +308,7 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
 
   // Thank-you letter to the 2025–2026 Honor Band, the ensemble whose recording earned the invitation (Draft 6) — PLACEHOLDER
   qualifyingBand: {
-    photo: "images/band-2025-26.jpg",
+    photo: "images/band-2025-26.webp",
     caption: "The 2025–2026 Walsh Honor Band",
     letterHeading: "To the 2025–2026 Honor Band",
     letter: `[Draft] Dear 2025–2026 Honor Band,
@@ -326,16 +326,12 @@ Thank you for your hard work, your kindness to each other, and your belief in wh
 };
 
 /* ---------- Student headshots ----------
- * Cropped from the official Midwest section photos (images/students/<instrument>-N.jpg,
+ * Cropped from the official Midwest section photos (images/students/<instrument>-N.webp,
  * numbered left to right in each section photo). Pairings confirmed by the director.
  */
 (function () {
   const P = window.PROGRAM;
-  // Review toggle (set on the draft picker page): blurred-background headshots vs. originals.
-  // Blurred is the default; originals live in images/students/.
-  let blur = true;
-  try { blur = localStorage.getItem("walsh-blur-headshots") !== "0"; } catch (err) {}
-  const dir = blur ? "students-blur" : "students";
+  // Background-blurred, hand-retouched headshots (unblurred originals are in git history).
   const photos = {
     "Scarlet Mobley": "oboe-1",
     "Chasity Coburn": "oboe-2",
@@ -402,7 +398,7 @@ Thank you for your hard work, your kindness to each other, and your belief in wh
     "Avery Tyler": "percussion-7",
     "Adrian Meono-Monsivais": "percussion-8",  };
   Object.keys(photos).forEach(name => {
-    P.students[name] = Object.assign({ photo: `images/${dir}/${photos[name]}.jpg`, photoConfirmed: true }, P.students[name] || {});
+    P.students[name] = Object.assign({ photo: `images/students/${photos[name]}.webp`, photoConfirmed: true }, P.students[name] || {});
   });
 })();
 

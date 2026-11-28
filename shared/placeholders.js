@@ -120,4 +120,17 @@
   function section(g) { return g ? (window.ASSET_ROOT || "../") + g.photo : ""; }
 
   window.PH = { portrait, initialsBadge, bandPhoto, band, candid, section, photoFor };
+
+  /* Warm the cache with photos that only appear inside pop-ups (composer headshots), so a
+   * dialog opens with its photo already decoded. Runs after the page has finished loading and
+   * the browser is idle, so it never competes with what's on screen. */
+  function preloadDialogPhotos() {
+    const P = window.PROGRAM;
+    if (!P || !P.pieces) return;
+    const urls = P.pieces.map(p => p.composerPhoto && photoFor({ name: p.composer, photo: p.composerPhoto })).filter(u => u && !u.startsWith("data:"));
+    window.__preloaded = urls.map(u => { const i = new Image(); i.decoding = "async"; i.src = u; if (i.decode) i.decode().catch(() => {}); return i; });
+  }
+  const idle = window.requestIdleCallback || (fn => setTimeout(fn, 400));
+  if (document.readyState === "complete") idle(preloadDialogPhotos);
+  else window.addEventListener("load", () => idle(preloadDialogPhotos));
 })();
