@@ -570,9 +570,10 @@
   html.pt .scene:not(.group, .mus-intro) { min-height: 100lvh; display: flex; flex-direction: column; justify-content: center; }
   html.pt section.scene { padding-top: max(28px, 5svh); padding-bottom: calc(max(24px, 4svh) + var(--bar)); }
   html.pt .prog button { padding-top: clamp(8px, 1.3svh, 14px); padding-bottom: clamp(8px, 1.3svh, 14px); }
-  html.pt .opening { min-height: 100lvh; display: flex; flex-direction: column; padding-bottom: var(--bar); }
-  html.pt .opening .hero .pan { height: var(--hero-h, max(clamp(400px, 60svh, 520px), calc(100cqw / var(--ar)))); }
-  html.pt .opening .details { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  html.pt .opening { height: 100lvh; min-height: 0; display: flex; flex-direction: column; padding-bottom: var(--bar); }
+  html.pt .opening .hero { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+  html.pt .opening .hero .pan { flex: 1 1 0; min-height: 0; height: auto; }
+  html.pt .opening .details { flex: none; padding-bottom: max(18px, 3svh); }
 </style>
 </head>
 <body>
@@ -721,10 +722,12 @@
     };
     if (img.complete) setup(); else img.addEventListener("load", setup);
     addEventListener("resize", setup);
+    if (window.ResizeObserver) new ResizeObserver(setup).observe(pan);
+    // the hint goes away once the visitor swipes the photo (our own re-centering doesn't count)
     let start = null;
+    ["touchstart", "pointerdown", "wheel"].forEach(ev => pan.addEventListener(ev, () => { start = pan.scrollLeft; }, { passive: true }));
     pan.addEventListener("scroll", () => {
-      if (start === null) { start = pan.scrollLeft; return; }
-      if (Math.abs(pan.scrollLeft - start) > 24) hero.classList.add("panned");
+      if (start !== null && Math.abs(pan.scrollLeft - start) > 24) hero.classList.add("panned");
     }, { passive: true });
   })();
 
@@ -856,17 +859,11 @@
 
     /* portrait: fit each section to one screen (see the html.pt CSS) */
     const zoomers = [...document.querySelectorAll("#program, #directors, #staff, #about, #thanks, .finale")];
-    const heroPan = document.querySelector(".opening .hero .pan"), details = document.querySelector(".opening .details");
     let ptKey = "";
     const layoutPortrait = () => {
       const W = root.clientWidth, H = probe.offsetHeight || innerHeight;
       if (ptKey === W + "x" + H) return;
       ptKey = W + "x" + H;
-      // opening: the band photo takes whatever height the concert details leave
-      const dk = [...details.children], ds = getComputedStyle(details);  // the details' own height, not the space they stretch into
-      const detailsH = dk[dk.length - 1].getBoundingClientRect().bottom - dk[0].getBoundingClientRect().top + px(ds.paddingTop) + px(ds.paddingBottom) + px(getComputedStyle(dk[0]).marginTop);
-      root.style.setProperty("--hero-h", Math.max(Math.round(H * 0.4), Math.floor(H - detailsH)) + "px");
-      if (!heroPan.closest(".hero").classList.contains("panned")) heroPan.scrollLeft = (heroPan.scrollWidth - heroPan.clientWidth) / 2;
       // lists and text: zoom out a little if that makes them fit (never below 72%); longer ones just run past one screen
       zoomers.forEach(sec => {
         const kids = [...sec.children];
@@ -928,7 +925,7 @@
       root.classList.toggle("fx", mq.matches);
       root.classList.toggle("mo", !mq.matches && !calm.matches);
       root.classList.toggle("pt", !mq.matches);
-      root.style.removeProperty("--hero-h"); ptKey = "";
+      ptKey = "";
       zoomers.forEach(sec => [...sec.children].forEach(k => k.style.zoom = ""));
       if (!mq.matches) layoutPortrait();
       watchMo();
