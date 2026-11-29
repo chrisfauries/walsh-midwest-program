@@ -539,6 +539,40 @@
     html.fx .opening.shown .hero img { opacity: 1; transform: none; }
     html.fx .opening.shown .hero h1 > span { opacity: 1; transform: none; }
   }
+
+  /* phones held upright: no full-screen scenes, but each item eases in as it scrolls into view, every time.
+     Smaller moves than the desktop version so it stays calm on a small screen. */
+  @media (prefers-reduced-motion: no-preference) {
+    html.mo :where(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .letter-photo, .letter, .thanks-more > *) {
+      opacity: 0; transform: translateY(18px);
+      transition: opacity .6s ease, transform .8s cubic-bezier(.2,.75,.2,1); transition-delay: var(--sd, 0ms);
+    }
+    html.mo .head .stripe { transform: scaleX(0); transition-duration: .6s, 1s; }
+    html.mo .prog li { transform: translateX(-24px); }
+    html.mo :is(.faces button, .staff button) { transform: scale(.8); }
+    html.mo .shot img:not(.bg) { transform: scale(.96); transition-duration: .9s, 1.4s; }
+    html.mo :is(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .letter-photo, .letter, .thanks-more > *).seen { opacity: 1; transform: none; }
+    /* opening: the band photo fades up and the title rises (no zoom: the photo can be swiped sideways) */
+    html.mo .hero img { opacity: 0; transition: opacity 1.2s ease; }
+    html.mo .hero h1 > span { opacity: 0; transform: translateY(18px); transition: opacity .9s ease, transform 1.1s cubic-bezier(.2,.75,.2,1); }
+    html.mo .hero h1 .l2 { transition-delay: .18s; }
+    html.mo .hero.seen img, html.mo .hero.seen h1 > span { opacity: 1; transform: none; }
+    /* the soft gold glow behind each section title fades in with the title */
+    html.mo .head::before, html.mo .head::after, html.fx .scene .head::before, html.fx .scene .head::after { opacity: 0; transition: opacity 1.4s ease .15s; }
+    html.mo .head:has(h2.seen)::before, html.mo .head:has(h2.seen)::after, html.fx .scene.shown .head::before, html.fx .scene.shown .head::after { opacity: .16; }
+  }
+
+  /* phones & tablets held upright: each section is one screen. It is as tall as the window with the address bar hidden
+     (so the next section never peeks in), its content sits centered within the window with the bar showing, and JS sizes
+     the content to fit (a gentle zoom-out for lists). Text-heavy sections that can't fit legibly simply run longer.
+     The musician sections are left as one continuous scroll. */
+  html.pt { --bar: calc(100lvh - 100svh); }
+  html.pt .scene:not(.group, .mus-intro) { min-height: 100lvh; display: flex; flex-direction: column; justify-content: center; }
+  html.pt section.scene { padding-top: max(28px, 5svh); padding-bottom: calc(max(24px, 4svh) + var(--bar)); }
+  html.pt .prog button { padding-top: clamp(8px, 1.3svh, 14px); padding-bottom: clamp(8px, 1.3svh, 14px); }
+  html.pt .opening { min-height: 100lvh; display: flex; flex-direction: column; padding-bottom: var(--bar); }
+  html.pt .opening .hero .pan { height: var(--hero-h, max(clamp(400px, 60svh, 520px), calc(100cqw / var(--ar)))); }
+  html.pt .opening .details { flex: 1; display: flex; flex-direction: column; justify-content: center; }
 </style>
 </head>
 <body>
@@ -628,7 +662,7 @@
       </header>
       ${P.sectionPhotos.map(g => { const cc = col(g.instruments[0]); return `
         <div class="group scene" style="--c:${cc}">
-          <figure class="shot"><figcaption><b>${e(g.title)}</b></figcaption><img class="bg" alt="" aria-hidden="true" loading="lazy" src="${PH.section(g)}"><img data-zoom data-full="${full(g.photo)}" alt="${e(g.title)} section photo" loading="lazy" src="${PH.section(g)}"></figure>
+          <figure class="shot"><figcaption><b>${e(g.title)}</b></figcaption><img class="bg" alt="" aria-hidden="true" loading="lazy" src="${PH.section(g)}"><img data-zoom data-full="${full(g.photo)}" alt="${e(g.title)} section photo" width="1200" height="800" loading="lazy" src="${PH.section(g)}"></figure>
           <div class="faces" data-n="${U.photoOrder(g).length}" style="${grid(U.photoOrder(g).length)}">${g.rows.flatMap(([, names]) => names).map(n => { const inst = U.instrumentOf(n), st = U.student(n, inst); return `<button data-student="${e(n)}" data-inst="${e(inst)}" style="--c:${col(inst)}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(st, PAL, { fontSize: 40, initialsY: 100 })}"></span><span class="nm">${twoLine(n)}</span></button>`; }).join("")}</div>
         </div>`; }).join("")}
     </section>
@@ -762,10 +796,10 @@
     const px = v => parseFloat(v) || 0;
     /* the biggest headshots that fit a w×h area: try every column count, keep the one with the largest bubbles
        (names need about 6.5 characters of room, so columns never get too narrow for them) */
-    const fit = (n, w, h, faces) => {
+    const fit = (n, w, h, faces, capMax = 240) => {
       const cs = getComputedStyle(faces), gx = px(cs.columnGap), gy = px(cs.rowGap);
       const nm = faces.querySelector(".nm"), ns = getComputedStyle(nm), fs = px(ns.fontSize);
-      const label = fs * 1.2 * 2 + px(ns.marginTop), minPitch = fs * 6.5, cap = Math.min(240, h * 0.6);
+      const label = fs * 1.2 * 2 + px(ns.marginTop), minPitch = fs * 6.5, cap = Math.min(capMax, h * 0.6);
       let best = { b: 0, cols: Math.min(n, 3), rows: Math.ceil(n / Math.min(n, 3)), score: 0 };
       for (let cols = 1; cols <= n; cols++) {
         const rows = Math.ceil(n / cols), waste = rows * cols - n;
@@ -820,6 +854,30 @@
       });
     };
 
+    /* portrait: fit each section to one screen (see the html.pt CSS) */
+    const zoomers = [...document.querySelectorAll("#program, #directors, #staff, #about, #thanks, .finale")];
+    const heroPan = document.querySelector(".opening .hero .pan"), details = document.querySelector(".opening .details");
+    let ptKey = "";
+    const layoutPortrait = () => {
+      const W = root.clientWidth, H = probe.offsetHeight || innerHeight;
+      if (ptKey === W + "x" + H) return;
+      ptKey = W + "x" + H;
+      // opening: the band photo takes whatever height the concert details leave
+      const dk = [...details.children], ds = getComputedStyle(details);  // the details' own height, not the space they stretch into
+      const detailsH = dk[dk.length - 1].getBoundingClientRect().bottom - dk[0].getBoundingClientRect().top + px(ds.paddingTop) + px(ds.paddingBottom) + px(getComputedStyle(dk[0]).marginTop);
+      root.style.setProperty("--hero-h", Math.max(Math.round(H * 0.4), Math.floor(H - detailsH)) + "px");
+      if (!heroPan.closest(".hero").classList.contains("panned")) heroPan.scrollLeft = (heroPan.scrollWidth - heroPan.clientWidth) / 2;
+      // lists and text: zoom out a little if that makes them fit (never below 72%); longer ones just run past one screen
+      zoomers.forEach(sec => {
+        const kids = [...sec.children];
+        kids.forEach(k => k.style.zoom = "");
+        const room = H - px(getComputedStyle(sec).paddingTop) - Math.max(24, H * 0.04);
+        const used = kids[kids.length - 1].getBoundingClientRect().bottom - kids[0].getBoundingClientRect().top;
+        const z = room / used;
+        if (z < 1 && z >= 0.72) kids.forEach(k => k.style.zoom = z.toFixed(3));
+      });
+    };
+
     /* the opening waits until the band photo and fonts are ready (or 2.5s at most), then fades in and settles,
        so the effect actually plays on arrival instead of happening before the first paint */
     const opening = document.querySelector(".opening"), heroImg = opening.querySelector(".hero img");
@@ -827,7 +885,33 @@
     Promise.race([
       Promise.all([heroImg.decode ? heroImg.decode().catch(() => {}) : Promise.resolve(), document.fonts ? document.fonts.ready : Promise.resolve()]),
       new Promise(r => setTimeout(r, 2500))
-    ]).then(() => { openReady = true; requestAnimationFrame(() => requestAnimationFrame(() => on() && reveal())); });
+    ]).then(() => { openReady = true; requestAnimationFrame(() => requestAnimationFrame(() => on() ? reveal() : watchMo())); });
+
+    /* phones held upright: each item eases in as it scrolls into view and resets once it's fully off screen,
+       so it plays again on every visit, scrolling either way. Items arriving together ripple in order. */
+    const MO = ".details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .letter-photo, .letter, .thanks-more > *";
+    const moItems = [...document.querySelectorAll(MO)], hero = opening.querySelector(".hero");
+    const moOn = () => root.classList.contains("mo");
+    let moQueued = false;
+    const moCheck = () => {
+      moQueued = false;
+      if (!moOn()) return;
+      if (openReady) hero.classList.add("seen");
+      const vh = innerHeight, arriving = [];
+      moItems.forEach(el => {
+        const r = el.getBoundingClientRect();
+        if (!r.height) return;  // not displayed
+        const seen = el.classList.contains("seen");
+        if (!seen && r.top < vh * 0.92 && r.bottom > 0 && (openReady || !opening.contains(el))) arriving.push([el, r]);
+        else if (seen && (r.bottom <= 0 || r.top >= vh)) el.classList.remove("seen");
+      });
+      arriving.sort((a, b) => a[1].top - b[1].top || a[1].left - b[1].left)
+        .forEach(([el], k) => { el.style.setProperty("--sd", Math.min(k, 8) * 70 + "ms"); el.classList.add("seen"); });
+    };
+    const watchMo = () => { if (!moQueued) { moQueued = true; requestAnimationFrame(moCheck); } };
+    addEventListener("scroll", () => moOn() && watchMo(), { passive: true });
+    addEventListener("resize", () => moOn() && watchMo());
+    ["load", "pageshow", "hashchange"].forEach(ev => addEventListener(ev, () => moOn() && watchMo()));
 
     // reveal a scene once it's meaningfully on screen
     const reveal = () => {
@@ -842,14 +926,20 @@
     const tips = [...document.querySelectorAll(".tip")].map(t => [t.lastChild, t.lastChild.textContent]);
     const apply = () => {
       root.classList.toggle("fx", mq.matches);
+      root.classList.toggle("mo", !mq.matches && !calm.matches);
+      root.classList.toggle("pt", !mq.matches);
+      root.style.removeProperty("--hero-h"); ptKey = "";
+      zoomers.forEach(sec => [...sec.children].forEach(k => k.style.zoom = ""));
+      if (!mq.matches) layoutPortrait();
+      watchMo();
       tips.forEach(([node, text]) => { node.textContent = mq.matches && hover.matches ? text.replace(/^Tap/, "Click") : text; });
       if (mq.matches) requestAnimationFrame(() => { lastSize = ""; layoutMosaic(); layoutGroups(); requestAnimationFrame(reveal); });
     };
-    mq.addEventListener("change", apply); hover.addEventListener("change", apply);
+    mq.addEventListener("change", apply); hover.addEventListener("change", apply); calm.addEventListener("change", apply);
     let rt = 0;
-    addEventListener("resize", () => { if (!on()) return; reveal(); clearTimeout(rt); rt = setTimeout(() => { layoutMosaic(); layoutGroups(); }, 150); });
+    addEventListener("resize", () => { if (!on()) { clearTimeout(rt); rt = setTimeout(() => { if (on()) return; layoutPortrait(); watchMo(); }, 150); return; } reveal(); clearTimeout(rt); rt = setTimeout(() => { layoutMosaic(); layoutGroups(); }, 150); });
     ["load", "pageshow", "hashchange"].forEach(ev => addEventListener(ev, () => on() && reveal()));
-    if (document.fonts) document.fonts.ready.then(() => { if (on()) { lastSize = ""; layoutMosaic(); } });
+    if (document.fonts) document.fonts.ready.then(() => { if (on()) { lastSize = ""; layoutMosaic(); layoutGroups(); } else { ptKey = ""; layoutPortrait(); watchMo(); } });
     apply();
   })();
 
