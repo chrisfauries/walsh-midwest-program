@@ -144,10 +144,26 @@
   .admin { margin-top: 22px; font-size: 13.5px; color: var(--muted); }
   .admin b { display: block; color: var(--text); font-family: var(--serif); font-weight: 400; font-size: 20px; }
   .admin div + div { margin-top: 10px; }
-  .motto { font-family: var(--serif); font-size: 30px; line-height: 1.1; margin: 44px 0 0; }
-  .motto i { color: var(--gold-text); }
+  /* the band motto as a "mirror stack": small capitals set up two big italic words; font-size is the size of "everything" */
+  .thanks-more .motto { font-family: var(--serif); font-size: clamp(58px, 19vw, 84px); line-height: .9; margin: 48px 0 0; text-align: center; color: var(--text); }
+  .motto .half { display: block; }
+  .motto .s { display: block; font-family: var(--sans); font-size: max(11px, .15em); font-weight: 700; letter-spacing: .4em; padding-left: .4em; text-transform: uppercase; color: var(--muted); line-height: 1.2; }
+  .motto .w { display: inline-block; font-style: italic; font-size: .79em; color: var(--gold-text); padding: .04em .08em .2em; }
+  .motto .w.e { position: relative; font-size: 1em; color: var(--text); padding-bottom: .36em; }
+  .motto .w.e::after { content: ""; position: absolute; left: 10%; right: 10%; bottom: .05em; height: max(4px, .045em); border-radius: 4px; background: var(--five); }
   footer { text-align: center; color: var(--muted); font-size: 12.5px; padding: 40px 20px calc(40px + env(safe-area-inset-bottom)); }
   footer a { color: inherit; }
+  /* the credit line hides a little game: each click adds a pair of dots, and a sixth click opens a photo */
+  footer .credit { display: flex; align-items: center; gap: 8px; width: fit-content; margin: 18px auto 0; padding: 4px 6px; background: none; border: 0; color: inherit; font: inherit; font-size: 10.5px; letter-spacing: .04em; cursor: default; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+  footer .credit .t { opacity: .65; }
+  footer .credit .d { display: flex; gap: 4px; }
+  footer .credit .d i { width: 6px; height: 6px; border-radius: 50%; background: var(--c); animation: dotpop .35s cubic-bezier(.3, 1.6, .5, 1); }
+  @keyframes dotpop { from { transform: scale(0); } }
+  @media (prefers-reduced-motion: reduce) { footer .credit .d i { animation: none; } }
+  html:root dialog.silly { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border-radius: 0; background: #000; overflow: hidden; }
+  dialog.silly::backdrop { background: #000; }
+  .silly img { display: block; width: 100%; height: 100%; object-fit: contain; cursor: zoom-out; }
+  .silly .x { position: absolute; top: 12px; right: 12px; float: none; margin: 0; }
 
   /* ---------- dialogs ---------- */
   dialog { border: 0; padding: 0; color: inherit; max-height: 90svh; width: min(94vw, 520px); border-radius: 22px; overflow: auto; overscroll-behavior: contain; }
@@ -235,7 +251,7 @@
     .letter p { font-size: 22px; }
     .thanks-more { max-width: 700px; margin: 56px auto 0; }
     .thanks-more p { font-size: 17px; }
-    .motto { font-size: 38px; }
+    .thanks-more .motto { font-size: 112px; }
   }
   @media (min-width: 1024px) {
     /* musicians: section photo beside its headshots, alternating sides */
@@ -390,12 +406,12 @@
   html.fx .finale .thanks-more > p:not(.motto) { grid-column: 2; grid-row: 1; align-self: end; margin: 0; }
   html.fx .finale .admin { grid-column: 2; grid-row: 2; align-self: start; }
   html.fx .finale .motto { grid-column: 1 / -1; grid-row: 3; }
-  html.fx .finale-photo img { max-height: 54svh; object-fit: cover; }
+  html.fx .finale-photo img { max-height: 44svh; object-fit: cover; }
   html.fx .finale-photo figcaption { font-size: clamp(12px, 1.4svh, 15px); margin-top: 1.2svh; }
   html.fx .thanks-more p { font-size: clamp(17px, 2.2svh, 24px); }
   html.fx .admin { font-size: clamp(13.5px, 1.6svh, 18px); margin-top: 4svh; }
   html.fx .admin b { font-size: clamp(20px, 2.8svh, 32px); }
-  html.fx .finale .motto { font-size: clamp(46px, 6.4svh, 84px); color: var(--text); margin-top: 6svh; }
+  html.fx .finale .motto { font-size: clamp(60px, 10.5svh, 140px); margin-top: 3.5svh; }
 
   /* photos that open full screen */
   html.fx img[data-zoom] { cursor: zoom-in; transition: filter .2s ease; }
@@ -499,8 +515,14 @@
     html.fx .thanks-more p { font-size: 13.5px; }
     html.fx .admin { font-size: 11px; margin-top: 2.5svh; }
     html.fx .admin b { font-size: 16px; }
-    html.fx .finale .motto { font-size: clamp(24px, 8svh, 46px); margin-top: 4svh; }
-    html.fx .finale-photo img { max-height: 62svh; border-radius: 10px; }
+    /* sideways phone: the two halves sit side by side */
+    html.fx section.finale .thanks-more:has(.finale-photo) { grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr); column-gap: 3vw; }
+    html.fx .finale .admin { display: flex; justify-content: center; gap: 2.4vw; margin-top: 2svh; }
+    html.fx .finale .admin div + div { margin-top: 0; }
+    html.fx .finale .admin div { flex: 1 1 0; max-width: 34%; line-height: 1.3; }
+    html.fx .finale .motto { font-size: clamp(26px, 9.5svh, 50px); margin-top: 2svh; display: flex; justify-content: center; align-items: flex-end; gap: 6vw; }
+    html.fx .finale .motto .s { font-size: 10px; }
+    html.fx .finale-photo img { max-height: 46svh; border-radius: 10px; }
     html.fx .finale-photo figcaption { display: none; }
 
     /* dialogs */
@@ -569,6 +591,10 @@
     html.mo :is(.faces button, .staff button) { transform: scale(.8); }
     html.mo .shot img:not(.bg) { transform: scale(.96); transition-duration: .9s, 1.4s; }
     html.mo :is(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .about-photo, .letter-photo, .letter, .thanks-more > *).seen { opacity: 1; transform: none; }
+    /* motto: the color stripe under "everything" draws in once the words are up */
+    html.fx .scene .motto .e::after, html.mo .motto .e::after { transform: scaleX(0); transform-origin: left; transition: transform .9s cubic-bezier(.2, .7, .2, 1) .5s; }
+    html.fx .scene.shown .motto .e::after { transition-delay: 1.5s; }
+    html.fx .scene.shown .motto .e::after, html.mo .motto.seen .e::after { transform: none; }
     /* opening: the band photo fades up and the title rises (no zoom: the photo can be swiped sideways) */
     html.mo .hero img { opacity: 0; transition: opacity 1.2s ease; }
     html.mo .hero h1 > span { opacity: 0; transform: translateY(18px); transition: opacity .9s ease, transform 1.1s cubic-bezier(.2,.75,.2,1); }
@@ -771,11 +797,11 @@
         ${P.directorsPhoto ? `<figure class="finale-photo"><img data-zoom data-full="${full(P.directorsPhoto.photo)}" alt="${e(P.directorsPhoto.caption)}" width="${P.directorsPhoto.width}" height="${P.directorsPhoto.height}" loading="lazy" src="${(window.ASSET_ROOT || "../") + P.directorsPhoto.photo}"><figcaption>${e(P.directorsPhoto.caption)}</figcaption></figure>` : ""}
         <p>${e(P.thanks)}</p>
         <div class="admin">${P.administration.map(a => `<div><b>${e(a.name)}</b>${e(a.role)}</div>`).join("")}</div>
-        <p class="motto">The way we do <i>anything</i> is the way we do <i>everything.</i></p>
+        <p class="motto"><span class="half"><span class="s">The way we do</span> <span class="w">anything</span></span> <span class="half"><span class="s">is the way we do</span> <span class="w e">everything.</span></span></p>
       </div>
     </section>
   </main>
-  <footer><div style="display:flex;justify-content:center;margin-bottom:16px">${stripe("90px")}</div>${e(c.school)} · ${e(c.district)}<br><a href="${e(c.siteUrl)}">walshband.com</a></footer>`;
+  <footer>${e(c.school)} · ${e(c.district)}<br><a href="${e(c.siteUrl)}">walshband.com</a><button class="credit" type="button"><span class="d l"></span><span class="t">Site design &amp; construction by Chris Fauries</span><span class="d r"></span></button></footer>`;
 
   /* ---------- hero: start centered, show the swipe hint until the photo is panned ---------- */
   (function () {
@@ -1057,6 +1083,17 @@
   document.addEventListener("click", ev => {
     const t = ev.target;
     if (t === dlg || t.closest("[data-close]")) return dlg.close();
+    const egg = t.closest(".credit");
+    if (egg) {
+      const l = egg.querySelector(".l"), r = egg.querySelector(".r"), n = r.children.length;
+      if (n < STRIPE.length) {
+        const dot = `<i style="--c:${FIVE[STRIPE[n]]}"></i>`;
+        l.insertAdjacentHTML("afterbegin", dot); r.insertAdjacentHTML("beforeend", dot);
+        return;
+      }
+      l.innerHTML = r.innerHTML = "";
+      return show("silly", `<img data-close alt="The four Walsh Band directors striding across a parking lot in single file" src="${window.ASSET_ROOT || "../"}images/silly.webp">`);
+    }
     const pb = t.closest("[data-piece]");
     if (pb) {
       const i = +pb.dataset.piece, p = P.pieces[i];
