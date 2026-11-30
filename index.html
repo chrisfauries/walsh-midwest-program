@@ -958,9 +958,9 @@
       const i = +pb.dataset.piece, p = P.pieces[i];
       return show("piece", `
         <div class="top"><img alt="${e(p.composer)}" src="${PH.photoFor({ name: p.composer, photo: p.composerPhoto }, PAL)}">
-          <div class="no">No. ${nn(i)}</div><h3>${e(p.title)}</h3><div class="by">${e(p.composer)}${p.duration ? " · " + e(p.duration) : ""}</div></div>
+          <div class="no">No. ${nn(i)}</div><h3>${e(p.title)}</h3><div class="by">${[p.composer, p.year, p.grade && "Grade " + p.grade, p.duration].filter(Boolean).map(e).join(" · ")}</div></div>
         <div class="body">
-          <h4>About the music${ph(p.placeholder)}</h4><p>${e(p.description)}</p>
+          <h4>About the music${ph(p.placeholder)}</h4>${String(p.description).split(/\n{2,}/).map(t => `<p>${e(t)}</p>`).join("")}
           <h4>About the composer</h4><p>${e(p.composerBio)}</p>
           <h4>Why we play it</h4><blockquote>${e(p.why)}</blockquote>
         </div>`, { "--a": cyc(i) });
