@@ -190,10 +190,10 @@ window.PROGRAM = {
       rows: [[null, ["Abhinav Kankanala", "Asmi Alex Thomas", "Gabriel Zhang"]]] },
     { id: "saxophone",     title: "Saxophones",             instruments: ["Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone"],
       rows: [[null, ["Yuno Mishina", "Elli Hwang", "Vedha Vigneswaran", "Ekagra Saksham", "Hasini Hewa-Kasakarage", "Seungyu Kang"]]] },
-    { id: "trumpet",       title: "Trumpets",               instruments: ["Trumpet"],
-      rows: [["Front row", ["Zack Bingham", "Everett Platt", "Sunwoo Jung", "Theo Nellans"]], ["Back row", ["Yenny Chae", "Malhar Bagal", "Jude Ferrero"]]] },
     { id: "horn",          title: "Horns",                  instruments: ["Horn"],
       rows: [["Front row", ["SJ Kuk", "Tamanna Narayan", "Thoshika Gali"]], ["Back row", ["Elianna Ma-Zepeta", "Ethan Bergeron", "Neha Murali"]]] },
+    { id: "trumpet",       title: "Trumpets",               instruments: ["Trumpet"],
+      rows: [["Front row", ["Zack Bingham", "Everett Platt", "Sunwoo Jung", "Theo Nellans"]], ["Back row", ["Yenny Chae", "Malhar Bagal", "Jude Ferrero"]]] },
     { id: "trombone",      title: "Trombones",              instruments: ["Trombone", "Bass Trombone"],
       rows: [[null, ["Aaryesh Dasgupta", "Prisha Gupta", "Eli Shadle", "Sevi Cochran", "Rishi Kotha", "Miles Ledgerwood"]]] },
     { id: "euphonium",     title: "Euphoniums",             instruments: ["Euphonium"],
@@ -223,8 +223,8 @@ window.PROGRAM = {
     { instrument: "Alto Saxophone", players: ["Elli Hwang", "Yuno Mishina", "Ekagra Saksham", "Vedha Vigneswaran"] },
     { instrument: "Tenor Saxophone", players: ["Hasini Hewa-Kasakarage"] },
     { instrument: "Baritone Saxophone", players: ["Seungyu Kang"] },
-    { instrument: "Trumpet", players: ["Malhar Bagal", "Zack Bingham", "Yenny Chae", "Jude Ferrero", "Sunwoo Jung", "Theo Nellans", "Everett Platt"] },
     { instrument: "Horn", players: ["Ethan Bergeron", "Thoshika Gali", "SJ Kuk", "Elianna Ma-Zepeta", "Neha Murali", "Tamanna Narayan"] },
+    { instrument: "Trumpet", players: ["Malhar Bagal", "Zack Bingham", "Yenny Chae", "Jude Ferrero", "Sunwoo Jung", "Theo Nellans", "Everett Platt"] },
     { instrument: "Trombone", players: ["Sevi Cochran", "Prisha Gupta", "Rishi Kotha", "Miles Ledgerwood", "Eli Shadle"] },
     { instrument: "Bass Trombone", players: ["Aaryesh Dasgupta"] },
     { instrument: "Euphonium", players: ["Senuka Abeysinghe", "Aryav Bheemreddy", "Aiden Kim"] },
@@ -348,6 +348,9 @@ Thank you for your hard work, your kindness to each other, and your belief in wh
     signedBy: "[Draft] Jennifer Bergeron, Stone Wang, Zachary Glaser & Chris Fauries",
     placeholder: true,
   },
+
+  // Directors together, shown in the closing section
+  directorsPhoto: { photo: "images/directors.webp", width: 1600, height: 918, caption: "The Walsh Band directors: Stone Wang, Jennifer Bergeron, Zachary Glaser, and Chris Fauries" },
 
   thanks: "[Draft] The driving force behind every successful student is a family who truly values their child's education. The Walsh Band staff extends our heartfelt thanks to all parents for their continued support and commitment to their child's musical journey. We are deeply grateful for everything you do to make the Walsh Band program thrive.",
 };

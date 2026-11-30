@@ -63,7 +63,9 @@
   .head::before { left: -220px; } .head::after { right: -220px; }
   main { position: relative; z-index: 0; overflow-x: clip; }
   body { position: relative; }  /* the swirl texture scrolls with the page: a fixed layer jumps when a phone browser shows or hides its address bar */
-  body::before { content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; background-image: var(--swirls), var(--grain); background-size: 520px 520px, 180px 180px; }
+  body::before { content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; background-image: var(--grain); background-size: 180px 180px; }
+  .swirls { position: absolute; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+  .swirls svg { display: block; }
   .head { text-align: center; margin-bottom: 26px; }
   .head .k { font-size: 11px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-text); }
   .head h2 { font-family: var(--serif); font-weight: 400; font-size: 52px; line-height: .95; margin: 8px 0 14px; }
@@ -136,6 +138,9 @@
   section.finale { padding-top: 0; }  /* split out of #thanks only so desktop can give it its own screen */
   .thanks-more { margin-top: 40px; text-align: center; }
   .thanks-more p { color: var(--muted); font-size: 15.5px; }
+  .finale-photo { margin: 0 0 28px; }
+  .finale-photo img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 24px 50px -28px rgba(0,0,0,.8); }
+  .finale-photo figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
   .admin { margin-top: 22px; font-size: 13.5px; color: var(--muted); }
   .admin b { display: block; color: var(--text); font-family: var(--serif); font-weight: 400; font-size: 20px; }
   .admin div + div { margin-top: 10px; }
@@ -181,7 +186,6 @@
 
   /* ---------- tablet & desktop (phones are unchanged) ---------- */
   @media (min-width: 760px) {
-    body::before { background-size: 780px 780px, 180px 180px; }
     .head::before, .head::after { display: none; }
     .wrap { max-width: 980px; padding: 0 40px; }
     section.wrap { padding: 120px 40px 8px; }
@@ -256,6 +260,8 @@
      Every section is one window tall, snaps into place, sizes its content to the window, and animates in.
      Phones and portrait tablets never get .fx, so none of this touches them. */
   .mosaic, .about-photo { display: none; }
+  html.pt .about-photo { display: block; margin: 0 0 24px; }
+  html.pt .about-photo img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 24px 50px -28px rgba(0,0,0,.8); }
   html.fx { scroll-snap-type: y mandatory; scrollbar-gutter: stable; }  /* gutter: opening a dialog hides the scrollbar; keep the layout from shifting */
   /* --bar: the room a phone browser's address bar takes (0 on desktop). Each scene is as tall as the window with the bar hidden,
      so nothing from the next scene peeks in, while its content stays within the window with the bar showing. */
@@ -378,6 +384,14 @@
 
   /* closing screen */
   html.fx section.finale .thanks-more { margin-top: 0; max-width: min(1100px, 70vw); }
+  /* directors photo on the left, thanks and administrators on the right, the motto across the bottom */
+  html.fx section.finale .thanks-more:has(.finale-photo) { max-width: min(1560px, 90vw); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 4vw; align-items: center; }
+  html.fx .finale-photo { grid-column: 1; grid-row: 1 / 3; margin: 0; }
+  html.fx .finale .thanks-more > p:not(.motto) { grid-column: 2; grid-row: 1; align-self: end; margin: 0; }
+  html.fx .finale .admin { grid-column: 2; grid-row: 2; align-self: start; }
+  html.fx .finale .motto { grid-column: 1 / -1; grid-row: 3; }
+  html.fx .finale-photo img { max-height: 54svh; object-fit: cover; }
+  html.fx .finale-photo figcaption { font-size: clamp(12px, 1.4svh, 15px); margin-top: 1.2svh; }
   html.fx .thanks-more p { font-size: clamp(17px, 2.2svh, 24px); }
   html.fx .admin { font-size: clamp(13.5px, 1.6svh, 18px); margin-top: 4svh; }
   html.fx .admin b { font-size: clamp(20px, 2.8svh, 32px); }
@@ -486,6 +500,8 @@
     html.fx .admin { font-size: 11px; margin-top: 2.5svh; }
     html.fx .admin b { font-size: 16px; }
     html.fx .finale .motto { font-size: clamp(24px, 8svh, 46px); margin-top: 4svh; }
+    html.fx .finale-photo img { max-height: 62svh; border-radius: 10px; }
+    html.fx .finale-photo figcaption { display: none; }
 
     /* dialogs */
     html.fx dialog { max-height: 92svh; }
@@ -544,7 +560,7 @@
   /* phones held upright: no full-screen scenes, but each item eases in as it scrolls into view, every time.
      Smaller moves than the desktop version so it stays calm on a small screen. */
   @media (prefers-reduced-motion: no-preference) {
-    html.mo :where(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .letter-photo, .letter, .thanks-more > *) {
+    html.mo :where(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .about-photo, .letter-photo, .letter, .thanks-more > *) {
       opacity: 0; transform: translateY(18px);
       transition: opacity .6s ease, transform .8s cubic-bezier(.2,.75,.2,1); transition-delay: var(--sd, 0ms);
     }
@@ -552,7 +568,7 @@
     html.mo .prog li { transform: translateX(-24px); }
     html.mo :is(.faces button, .staff button) { transform: scale(.8); }
     html.mo .shot img:not(.bg) { transform: scale(.96); transition-duration: .9s, 1.4s; }
-    html.mo :is(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .letter-photo, .letter, .thanks-more > *).seen { opacity: 1; transform: none; }
+    html.mo :is(.details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .about-photo, .letter-photo, .letter, .thanks-more > *).seen { opacity: 1; transform: none; }
     /* opening: the band photo fades up and the title rises (no zoom: the photo can be swiped sideways) */
     html.mo .hero img { opacity: 0; transition: opacity 1.2s ease; }
     html.mo .hero h1 > span { opacity: 0; transform: translateY(18px); transition: opacity .9s ease, transform 1.1s cubic-bezier(.2,.75,.2,1); }
@@ -595,20 +611,67 @@
   const STRIPE = ["blue", "purple", "red", "gold", "green"];  // stripe order: red sits between warm colors so it doesn't "float"
   const col = inst => FIVE[P.sectionColor[inst] === "teal" ? "green" : P.sectionColor[inst]] || FIVE.gold;
   const cyc = i => FIVE[ORDER[i % 5]];
+  // the ten pieces: no two neighbors match, in the list or side by side in the desktop's two columns
+  // (No. 1 sits beside No. 6), and red never touches green. Pale Blue Dot, No. 7, stays blue.
+  const PIECE = ["gold", "red", "purple", "green", "blue", "red", "blue", "green", "purple", "gold"];
+  const pcol = i => FIVE[PIECE[i % PIECE.length]];
   const stripe = (w) => `<div class="stripe"${w ? ` style="width:${w}"` : ""} aria-hidden="true">${STRIPE.map(k => `<i style="background:${FIVE[k]}"></i>`).join("")}</div>`;
-  // faint hand-drawn-style swirls + fine grain for the background
+  // faint hand-drawn-style swirls scattered at random over the whole page (no repeating tile) + fine grain
   const svg = x => `url("data:image/svg+xml,${encodeURIComponent(x)}")`;
-  const SW = [
-    ["gold",   "M40 120c40-70 130-60 140 0s-70 80-90 30 40-60 60-20"],
-    ["purple", "M330 60c60-30 140 20 120 90s-110 60-110 0 70-50 80-5"],
-    ["blue",   "M70 380c-10-80 90-120 140-70s0 130-60 110-30-80 20-70"],
-    ["green",  "M300 300c70-40 170 10 160 90s-120 80-130 20 60-70 90-30"],
-    ["red",    "M230 200c30-30 80-20 85 15s-40 50-55 25 15-35 35-20"],
-    ["blue",   "M440 470c30-40 90-30 80 20"],
-    ["gold",   "M-20 260c50 20 60 70 30 100"],
-    ["purple", "M150 500c20-50 80-60 110-30"]
+  const SW = [  // [path, its center x, center y, rough radius]: each swirl is drawn around its own center
+    ["M40 120c40-70 130-60 140 0s-70 80-90 30 40-60 60-20", 110, 128, 78],
+    ["M330 60c60-30 140 20 120 90s-110 60-110 0 70-50 80-5", 400, 120, 82],
+    ["M70 380c-10-80 90-120 140-70s0 130-60 110-30-80 20-70", 135, 355, 86],
+    ["M300 300c70-40 170 10 160 90s-120 80-130 20 60-70 90-30", 385, 370, 92],
+    ["M230 200c30-30 80-20 85 15s-40 50-55 25 15-35 35-20", 272, 215, 46],
+    ["M440 470c30-40 90-30 80 20", 480, 460, 40],
+    ["M-20 260c50 20 60 70 30 100", 10, 310, 50],
+    ["M150 500c20-50 80-60 110-30", 205, 475, 55]
   ];
-  document.documentElement.style.setProperty("--swirls", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" fill="none" stroke-width="2.2" stroke-linecap="round" opacity=".2">${SW.map(([k, d]) => `<path d="${d}" stroke="${FIVE[k]}"/>`).join("")}</svg>`));
+  {
+    const box = document.createElement("div");
+    box.className = "swirls"; box.setAttribute("aria-hidden", "true");
+    document.body.prepend(box);
+    // seeded random numbers, so the scatter is the same on every visit and doesn't reshuffle as the page grows
+    const rng = seed => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+    const KEYS = Object.keys(FIVE);
+    let doneW = 0, doneH = 0;
+    const draw = () => {
+      const W = document.documentElement.clientWidth, H = document.body.scrollHeight;
+      if (!W || (W === doneW && H <= doneH)) return;
+      const sc = W >= 760 ? 1.5 : 1, band = 520 * sc, bands = Math.ceil(H / band) + 1;
+      doneW = W; doneH = bands * band;
+      const placed = [], paths = [];
+      for (let b = 0; b < bands; b++) {
+        const r = rng(7919 * (b + 1)), per = Math.max(4, Math.round(8 * W / band));
+        for (let k = 0; k < per; k++) {
+          const [d, cx, cy, rad] = SW[Math.floor(r() * SW.length)], s = sc * (0.8 + r() * 0.45), R = rad * s;
+          // best of a few random spots: the one farthest from the swirls already placed
+          let best = null, bestGap = -Infinity;
+          for (let t = 0; t < 24 && bestGap < 24 * sc; t++) {
+            const x = r() * W, y = (b + r()) * band;
+            let gap = Infinity;
+            for (const p of placed) if (Math.abs(p.y - y) < 500 * sc) gap = Math.min(gap, Math.hypot(p.x - x, p.y - y) - p.R - R);
+            if (gap > bestGap) { bestGap = gap; best = { x, y, R }; }
+          }
+          // color: different from its nearest neighbor
+          let near = null, nd = Infinity;
+          for (const p of placed) { const q = Math.hypot(p.x - best.x, p.y - best.y); if (q < nd) { nd = q; near = p; } }
+          let c = KEYS[Math.floor(r() * 5)];
+          if (near && c === near.c) c = KEYS[(KEYS.indexOf(c) + 1 + Math.floor(r() * 4)) % 5];
+          best.c = c; placed.push(best);
+          paths.push(`<path transform="translate(${best.x.toFixed(0)} ${best.y.toFixed(0)}) rotate(${Math.floor(r() * 360)}) scale(${r() < .5 ? "-" : ""}${s.toFixed(2)} ${s.toFixed(2)}) translate(${-cx} ${-cy})" d="${d}" stroke="${FIVE[c]}"/>`);
+        }
+      }
+      box.innerHTML = `<svg width="${W}" height="${doneH}" fill="none" stroke-width="2.2" stroke-linecap="round" opacity=".2">${paths.join("")}</svg>`;
+    };
+    let st;
+    const later = () => { clearTimeout(st); st = setTimeout(draw, 120); };
+    if (window.ResizeObserver) new ResizeObserver(later).observe(document.body);
+    addEventListener("resize", later);
+    addEventListener("load", draw);
+    setTimeout(draw, 0);
+  }
   document.documentElement.style.setProperty("--grain", svg(`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter><rect width="180" height="180" filter="url(#n)"/></svg>`));
   document.documentElement.style.setProperty("--five", `linear-gradient(90deg, ${STRIPE.map((k, i) => `${FIVE[k]} ${i * 20}% ${(i + 1) * 20}%`).join(", ")})`);
   // student labels: first name / last name, always two lines
@@ -648,7 +711,7 @@
     <section id="program" class="wrap scene">
       ${head("", "Program")}
       <ol class="prog">${P.pieces.map((p, i) => `
-        <li><button data-piece="${i}" style="--pc:${cyc(i)}" aria-label="${e(p.title)} by ${e(p.composer)}: program notes">
+        <li><button data-piece="${i}" style="--pc:${pcol(i)}" aria-label="${e(p.title)} by ${e(p.composer)}: program notes">
           <span class="n">${nn(i)}</span><span class="tx"><b>${e(p.title)}</b><small>${e(p.composer)}</small></span><span class="more" aria-hidden="true">${plus}</span>
         </button></li>`).join("")}
       </ol>
@@ -688,7 +751,7 @@
 
     <section id="about" class="wrap scene">
       ${head("Our Program", e(P.aboutProgram.heading) + ph(P.aboutProgram.placeholder))}
-      <div class="about-grid"><figure class="about-photo"><img data-zoom data-full="${full(P.bandPhotoCandid.photo)}" alt="The Walsh Honor Band" loading="lazy" src="${PH.candid()}"></figure><div class="prose">${U.paras(P.aboutProgram.body)}</div></div>
+      <div class="about-grid"><figure class="about-photo"><img data-zoom data-full="${full(P.bandPhotoCandid.photo)}" alt="The Walsh Honor Band" width="1600" height="959" loading="lazy" src="${PH.candid()}"></figure><div class="prose">${U.paras(P.aboutProgram.body)}</div></div>
     </section>
 
     <section id="thanks" class="wrap scene">
@@ -705,6 +768,7 @@
 
     <section class="wrap scene finale">
       <div class="thanks-more">
+        ${P.directorsPhoto ? `<figure class="finale-photo"><img data-zoom data-full="${full(P.directorsPhoto.photo)}" alt="${e(P.directorsPhoto.caption)}" width="${P.directorsPhoto.width}" height="${P.directorsPhoto.height}" loading="lazy" src="${(window.ASSET_ROOT || "../") + P.directorsPhoto.photo}"><figcaption>${e(P.directorsPhoto.caption)}</figcaption></figure>` : ""}
         <p>${e(P.thanks)}</p>
         <div class="admin">${P.administration.map(a => `<div><b>${e(a.name)}</b>${e(a.role)}</div>`).join("")}</div>
         <p class="motto">The way we do <i>anything</i> is the way we do <i>everything.</i></p>
@@ -771,14 +835,54 @@
         if (cells.length >= people.length) break;
       }
       cells.sort((a, b) => a.d - b.d);  // faces nearest the title, spare cells out at the edges
+      // colors: each bubble (and dot) differs from every neighbor already placed. Faces come from the shuffled list;
+      // when several colors are allowed, take the one with the most faces left so no color is stranded at the end.
+      const left = {};
+      mix.forEach(m => (left[people[m][1]] = left[people[m][1]] || []).push(m));
+      const pick = [], nf = people.length;
+      const near = cells.map(p => cells.map((q, j) => j).filter(j => cells[j] !== p && Math.hypot(cells[j].x - p.x, cells[j].y - p.y) < s * 1.2));
+      cells.forEach((p, i) => {
+        if (i >= nf) return;
+        const nb = new Set(near[i].filter(j => j < i).map(j => cells[j].c));
+        const avail = Object.keys(left).filter(k => left[k].length);
+        const ok = avail.filter(k => !nb.has(k));
+        const from = ok.length ? ok : avail;
+        const k = from.reduce((a, b) => left[b].length > left[a].length || (left[b].length === left[a].length && U.hash(b + i) % 7 > U.hash(a + i) % 7) ? b : a);
+        p.c = k; pick.push(left[k].shift());
+      });
+      // then trade faces around (a seeded annealing search, same result every time) to clear the remaining same-color neighbors
+      const bad = i => near[i].filter(j => j < nf && cells[j].c === cells[i].c).length;
+      let seed = 12345;
+      const rnd = () => (seed = (Math.imul(seed, 1103515245) + 12345) >>> 0) / 4294967296;
+      let cost = 0;
+      for (let i = 0; i < nf; i++) cost += bad(i);
+      let best = cost, bestPick = pick.slice(), bestC = cells.slice(0, nf).map(p => p.c);
+      for (let it = 0; it < 40000 && best > 0; it++) {
+        const i = Math.floor(rnd() * nf), j = Math.floor(rnd() * nf);
+        if (cells[i].c === cells[j].c) continue;
+        const before = bad(i) + bad(j);
+        [cells[i].c, cells[j].c] = [cells[j].c, cells[i].c];
+        const delta = 2 * (bad(i) + bad(j) - before), temp = 1.5 * (1 - it / 40000) + 0.02;
+        if (delta <= 0 || rnd() < Math.exp(-delta / temp)) {
+          [pick[i], pick[j]] = [pick[j], pick[i]]; cost += delta;
+          if (cost < best) { best = cost; bestPick = pick.slice(); bestC = cells.slice(0, nf).map(p => p.c); }
+        } else [cells[i].c, cells[j].c] = [cells[j].c, cells[i].c];
+      }
+      bestPick.forEach((m, i) => { pick[i] = m; cells[i].c = bestC[i]; });
+      cells.forEach((p, i) => {
+        if (i < nf) return;
+        const nb = new Set(near[i].filter(j => j < i).map(j => cells[j].c));
+        const ok = DOTS.filter(k => !nb.has(k));
+        p.c = (ok.length ? ok : DOTS)[U.hash("d" + i) % (ok.length || DOTS.length)];
+      });
       const size = s * 0.86, off = (s - size) / 2;
       mosaic.innerHTML = cells.map((p, i) => {
         if (i < people.length) {
-          const [n, cc] = people[mix[i]], inst = U.instrumentOf(n), st = U.student(n, inst);
+          const [n, cc] = people[pick[i]], inst = U.instrumentOf(n), st = U.student(n, inst);
           return `<button data-student="${e(n)}" data-inst="${e(inst)}" title="${e(n)}" aria-label="${e(n)}" style="left:${(p.x + off).toFixed(1)}px;top:${(p.y + off).toFixed(1)}px;width:${size.toFixed(1)}px;height:${size.toFixed(1)}px;--c:${cc};--i:${i}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(st, PAL)}"></span></button>`;
         }
         const ds = size * (0.16 + (U.hash("d" + i) % 4) * 0.05);
-        return `<i class="dot" style="left:${(p.x + s / 2 - ds / 2).toFixed(1)}px;top:${(p.y + s / 2 - ds / 2).toFixed(1)}px;width:${ds.toFixed(1)}px;height:${ds.toFixed(1)}px;--c:${DOTS[i % 5]};--i:${i}"></i>`;
+        return `<i class="dot" style="left:${(p.x + s / 2 - ds / 2).toFixed(1)}px;top:${(p.y + s / 2 - ds / 2).toFixed(1)}px;width:${ds.toFixed(1)}px;height:${ds.toFixed(1)}px;--c:${p.c};--i:${i}"></i>`;
       }).join("");
     };
 
@@ -887,7 +991,7 @@
 
     /* phones held upright: each item eases in as it scrolls into view and resets once it's fully off screen,
        so it plays again on every visit, scrolling either way. Items arriving together ripple in order. */
-    const MO = ".details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .letter-photo, .letter, .thanks-more > *";
+    const MO = ".details > *, .head .k, .head h2, .head .stripe, .tip, .lede, .prog li, .shot figcaption, .shot img:not(.bg), .faces button, .dirs button, .staff button, .prose p, .about-photo, .letter-photo, .letter, .thanks-more > *";
     const moItems = [...document.querySelectorAll(MO)], hero = opening.querySelector(".hero");
     const moOn = () => root.classList.contains("mo");
     let moQueued = false;
@@ -963,7 +1067,7 @@
           <h4>About the music${ph(p.placeholder)}</h4>${String(p.description).split(/\n{2,}/).map(t => `<p>${e(t)}</p>`).join("")}
           <h4>About the composer</h4><p>${e(p.composerBio)}</p>
           <h4>Why we play it</h4><blockquote>${e(p.why)}</blockquote>
-        </div>`, { "--a": cyc(i) });
+        </div>`, { "--a": pcol(i) });
     }
     const zm = t.closest("img[data-zoom]");
     if (zm && document.documentElement.classList.contains("fx")) {
