@@ -363,10 +363,13 @@
   /* the photo floats inside its side with the blurred glow showing all around it (like the across-the-top layout) */
   html.fx .group.side.scene .shot img:not(.bg) { align-self: center; justify-self: center; height: 88svh; width: calc(100% - 5vw); box-shadow: 0 24px 60px -18px rgba(0,0,0,.55); -webkit-mask-image: none; mask-image: none; }
   html.fx .group.side .shot figcaption, html.fx .group.side .faces { position: relative; z-index: 2; }
+  /* section photos: rounded, with a block of the section's color offset behind one corner */
+  html.fx .group.side.scene .shot img:not(.bg) { border-radius: 20px; box-shadow: clamp(8px, 1.35svh, 14px) clamp(8px, 1.35svh, 14px) 0 0 color-mix(in srgb, var(--c) 85%, #000), 0 30px 70px -20px rgba(0,0,0,.7); }
   html.fx .group.side .shot img:not(.bg) { align-self: stretch; height: 100svh; max-height: none; object-fit: cover; object-position: var(--ox, 50%) 50%; box-shadow: none; }
   html.fx .group.band { grid-template-columns: minmax(0, 1fr); grid-template-rows: var(--bh) 1fr auto 1.3fr; }
   html.fx .group.band .shot .bg { grid-column: 1; grid-row: 1; height: var(--bh); margin-bottom: 0; -webkit-mask-image: linear-gradient(to bottom, #000 75%, transparent); mask-image: linear-gradient(to bottom, #000 75%, transparent); }
   html.fx .group.band .shot img:not(.bg) { grid-column: 1; grid-row: 1; justify-self: center; align-self: stretch; width: var(--pwid); height: var(--bh); max-height: none; object-fit: cover; object-position: 50% var(--oy, 50%); }
+  html.fx .group.band .shot img:not(.bg) { /* rounded, offset color block, clear of the top edge */ border-radius: 20px; align-self: end; height: var(--ph, var(--bh)); box-shadow: clamp(8px, 1.35svh, 14px) clamp(8px, 1.35svh, 14px) 0 0 color-mix(in srgb, var(--c) 85%, #000), 0 30px 70px -20px rgba(0,0,0,.7); }
   html.fx .group.band .shot figcaption { grid-column: 1; grid-row: 2; align-self: end; padding: 3svh 0 2.4svh; }
   html.fx .group.band .faces { grid-column: 1; grid-row: 3; padding: 0 6vw; --b: min(calc((100% - (var(--cols) - 1) * 2vw) / var(--cols)), calc(100svh - var(--bh) - 27svh), 200px); }
   html.fx .faces { padding-top: 0; margin-top: 0; --b: min(calc((100% - (var(--cols) - 1) * 2vw) / var(--cols)), calc((70svh - var(--rows) * 8svh) / var(--rows)), 240px);
@@ -974,7 +977,7 @@
         const b = BOX[(img.getAttribute("src") || "").split("/").pop().split(".")[0]];
         const IW = img.naturalWidth || 1200, IH = img.naturalHeight || 800, n = faces.children.length;
         g.classList.remove("side", "band"); faces.setAttribute("style", faces.dataset.grid);
-        ["--pw", "--ox", "--fade", "--bh", "--pwid", "--oy"].forEach(v => g.style.removeProperty(v));
+        ["--pw", "--ox", "--fade", "--bh", "--ph", "--pwid", "--oy"].forEach(v => g.style.removeProperty(v));
         if (!b) return;  // unknown photo: keep the safe uncropped layout
         const x0 = Math.max(0, b[0] - M) * IW, x1 = Math.min(1, b[2] + M) * IW, y0 = Math.max(0, b[1] - M) * IH, y1 = Math.min(1, b[3] + M) * IH;
         const s = 0.88 * H / IH, need = (x1 - x0) * s, inset = 0.05 * W;
@@ -992,12 +995,14 @@
           setFaces(faces, fit(n, W - pw - px(fc.paddingLeft) - px(fc.paddingRight), H * 0.86 - cap.offsetHeight, faces));
         } else {
           // a wide line of musicians: band across the top, headshots underneath
-          const bh = Math.round(H * 0.56), visH = Math.min(IH, bh / (W / IW));
-          let pwid = W, oyTop, oySpan;
+          // the framed photo sits inside the band's row: a gap above it and a margin at the sides
+          const bh = Math.round(H * 0.56), ph = Math.round(bh - 0.04 * H), AW = W * 0.95, visH = Math.min(IH, ph / (AW / IW));
+          let pwid = AW, oyTop, oySpan;
           if (y1 - y0 <= visH) { oySpan = IH - visH; oyTop = Math.min(Math.max((y0 + y1) / 2 - visH / 2, 0), oySpan); }
-          else { pwid = Math.min(W, bh * IW / (y1 - y0)); oySpan = IH - (y1 - y0); oyTop = y0; }  // too tall to span the width: crop only empty sky/ground
+          else { pwid = Math.min(AW, ph * IW / (y1 - y0)); oySpan = IH - (y1 - y0); oyTop = y0; }  // too tall to span the width: crop only empty sky/ground
           g.classList.add("band");
           g.style.setProperty("--bh", bh + "px");
+          g.style.setProperty("--ph", ph + "px");
           g.style.setProperty("--pwid", pwid.toFixed(1) + "px");
           g.style.setProperty("--oy", (oySpan > 1 ? oyTop / oySpan * 100 : 50).toFixed(2) + "%");
           const fc = getComputedStyle(faces);
