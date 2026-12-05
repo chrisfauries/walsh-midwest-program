@@ -248,7 +248,7 @@
         <img alt="${e(d.name)}" src="${PH.photoFor(d, PAL, { fontSize: 30 })}">
         <h3>${e(d.name)}</h3><div class="role">${e(d.role)}</div>
         <div class="teaches">${e(d.teaches || "")}</div>
-        <blockquote>“${e(d.quote)}”</blockquote>
+        ${d.quote ? `<blockquote>“${e(d.quote)}”</blockquote>` : ""}
         <details><summary>Read biography</summary>${U.paras(d.bio)}</details>
       </article>`).join("")}
   </section>

@@ -72,7 +72,7 @@
   .head .stripe { margin: 0 auto; width: 110px; }
   .tip { text-align: center; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--muted); margin: -12px 0 22px; }
   .tip svg { width: 14px; height: 14px; vertical-align: -2px; margin-right: 6px; opacity: .8; }
-  .lede { color: var(--muted); text-align: center; font-size: 15px; margin: -8px 0 22px; }
+  .lede { color: var(--muted); text-align: center; font-size: 15px; margin: 4px 0 22px; }
 
   /* program list (like Draft 5) */
   .prog { list-style: none; margin: 0; padding: 0; }
@@ -138,7 +138,8 @@
   .letter .sig { font-style: italic; margin-top: 18px; color: var(--gold-text); }
   section.finale { padding-top: 0; }  /* split out of #thanks only so desktop can give it its own screen */
   .thanks-more { margin-top: 40px; text-align: center; }
-  .thanks-more p { color: var(--muted); font-size: 15.5px; }
+  .thanks-more > p { color: var(--muted); font-size: 15.5px; }
+  .thanks-more .letter { text-align: left; margin: 0 0 8px; }
   .finale-photo { margin: 0 0 28px; }
   .finale-photo img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 24px 50px -28px rgba(0,0,0,.8); }
   .finale-photo figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
@@ -182,6 +183,7 @@
   .piece h4 { font-size: 11px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; margin: 24px 0 8px; opacity: .8; }
   .piece p { margin: 0 0 12px; font-size: 16px; line-height: 1.6; }
   .piece .writes { font-style: italic; opacity: .85; margin-bottom: 8px; }
+  .piece em { padding-right: .06em; }
   .piece .quote { border-left: 3px solid rgba(255,255,255,.45); padding-left: 16px; margin: 0 0 14px; }
   /* student: like Draft 1's card */
   dialog.student { background: linear-gradient(165deg, color-mix(in srgb, var(--c) 74%, #000) 0%, color-mix(in srgb, var(--c) 34%, #000) 100%); color: #fff; width: min(92vw, 380px); text-align: center; }
@@ -252,7 +254,7 @@
     .letter h3 { font-size: 40px; }
     .letter p { font-size: 22px; }
     .thanks-more { max-width: 700px; margin: 56px auto 0; }
-    .thanks-more p { font-size: 17px; }
+    .thanks-more > p { font-size: 17px; }
     .thanks-more .motto { font-size: 112px; }
   }
   @media (min-width: 1024px) {
@@ -407,17 +409,20 @@
   /* closing screen */
   html.fx section.finale .thanks-more { margin-top: 0; max-width: min(1100px, 70vw); }
   /* directors photo on the left, thanks and administrators on the right, the motto across the bottom */
-  html.fx section.finale .thanks-more:has(.finale-photo) { max-width: min(1560px, 90vw); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 4vw; align-items: center; }
-  html.fx .finale-photo { grid-column: 1; grid-row: 1 / 3; margin: 0; }
-  html.fx .finale .thanks-more > p:not(.motto) { grid-column: 2; grid-row: 1; align-self: end; margin: 0; }
-  html.fx .finale .admin { grid-column: 2; grid-row: 2; align-self: start; }
+  html.fx section.finale .thanks-more:has(.finale-photo) { max-width: min(1560px, 90vw); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 3.5vw; align-items: center; }
+  html.fx .finale-photo { grid-column: 1; grid-row: 1; margin: 0; }
+  html.fx .finale .letter.parents { grid-column: 2; grid-row: 1; margin: 0; max-width: none; padding: 3.2svh 2.4vw 2.8svh; }
+  html.fx .finale .letter.parents h3 { font-size: clamp(26px, 3.4svh, 44px); margin-bottom: 1.3svh; }
+  html.fx .finale .letter.parents p { font-size: clamp(14.5px, 1.85svh, 22px); line-height: 1.42; margin-bottom: 1svh; }
+  html.fx .finale .admin { grid-column: 1 / -1; grid-row: 2; display: flex; justify-content: center; gap: 4vw; }
+  html.fx .finale .admin div + div { margin-top: 0; }
   html.fx .finale .motto { grid-column: 1 / -1; grid-row: 3; }
   html.fx .finale-photo img { max-height: 44svh; object-fit: cover; }
   html.fx .finale-photo figcaption { font-size: clamp(12px, 1.4svh, 15px); margin-top: 1.2svh; }
-  html.fx .thanks-more p { font-size: clamp(17px, 2.2svh, 24px); }
-  html.fx .admin { font-size: clamp(13.5px, 1.6svh, 18px); margin-top: 4svh; }
-  html.fx .admin b { font-size: clamp(20px, 2.8svh, 32px); }
-  html.fx .finale .motto { font-size: clamp(60px, 10.5svh, 140px); margin-top: 3.5svh; }
+  html.fx .thanks-more > p { font-size: clamp(17px, 2.2svh, 24px); }
+  html.fx .admin { font-size: clamp(13px, 1.5svh, 17px); margin-top: 3.5svh; }
+  html.fx .admin b { font-size: clamp(19px, 2.5svh, 30px); }
+  html.fx .finale .motto { font-size: clamp(56px, 9.5svh, 130px); margin-top: 3svh; }
 
   /* photos that open full screen */
   html.fx img[data-zoom] { cursor: zoom-in; transition: filter .2s ease; }
@@ -520,7 +525,7 @@
     html.fx #thanks .letter h3 { font-size: 18px; margin-bottom: 6px; }
     html.fx #thanks .letter p { font-size: 12.5px; line-height: 1.36; margin-bottom: 5px; }
     html.fx #thanks .letter-photo figcaption { font-size: 11px; padding-top: 6px; }
-    html.fx .thanks-more p { font-size: 13.5px; }
+    html.fx .thanks-more > p { font-size: 13.5px; }
     html.fx .admin { font-size: 11px; margin-top: 2.5svh; }
     html.fx .admin b { font-size: 16px; }
     /* sideways phone: the two halves sit side by side */
@@ -531,6 +536,10 @@
     html.fx .finale .admin b { white-space: nowrap; }
     html.fx .finale .motto { font-size: clamp(26px, 9.5svh, 50px); margin-top: 2svh; display: flex; justify-content: center; align-items: flex-end; gap: 6vw; }
     html.fx .finale .motto .s { font-size: 10px; }
+    html.fx .finale .letter.parents { padding: 10px 14px 8px; }
+    html.fx .finale .letter.parents::before { filter: blur(10px); }
+    html.fx .finale .letter.parents h3 { font-size: 15px; margin-bottom: 4px; }
+    html.fx .finale .letter.parents p { font-size: min(11px, 2.7svh); line-height: 1.32; margin-bottom: 3px; }
     html.fx .finale-photo img { max-height: 46svh; border-radius: 10px; }
     html.fx .finale-photo figcaption { display: none; }
 
@@ -777,7 +786,6 @@
 
     <section id="staff" class="wrap scene">
       ${head("With Gratitude", "Private Lesson Staff")}
-      <p class="tip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.5V3.25a1.25 1.25 0 0 1 2.5 0V7.5l3.1.7a1.6 1.6 0 0 1 1.2 1.85l-.6 3.2a1.6 1.6 0 0 1-1.6 1.25H7.6a1.6 1.6 0 0 1-1.3-.67L3.7 10.3a1.1 1.1 0 0 1 1.6-1.5z"/></svg>Tap a teacher to read their bio</p>
       <p class="lede">${e(P.lessonStaffIntro)}</p>
       <div class="staff">${P.lessonStaff.map((t, i) => `
         <button data-staff="${i}" style="--sc:${cyc(i)}"><span class="pic"><img alt="" loading="lazy" src="${PH.photoFor(t, PAL, { fontSize: 40, initialsY: 100 })}"></span><b>${e(t.name)}</b><small>${e(t.instrument)}</small></button>`).join("")}
@@ -804,7 +812,7 @@
     <section class="wrap scene finale">
       <div class="thanks-more">
         ${P.directorsPhoto ? `<figure class="finale-photo"><img data-zoom data-full="${full(P.directorsPhoto.photo)}" alt="${e(P.directorsPhoto.caption)}" width="${P.directorsPhoto.width}" height="${P.directorsPhoto.height}" loading="lazy" src="${(window.ASSET_ROOT || "../") + P.directorsPhoto.photo}"><figcaption>${e(P.directorsPhoto.caption)}</figcaption></figure>` : ""}
-        <p>${e(P.thanks)}</p>
+        <article class="letter parents"><h3>${e(P.thanksHeading || "Thank you")}</h3>${U.paras(P.thanks)}${P.thanksSignedBy ? `<p class="sig">${e(P.thanksSignedBy)}</p>` : ""}</article>
         <div class="admin">${P.administration.map(a => `<div><b>${e(a.name)}</b>${e(a.role)}</div>`).join("")}</div>
         <p class="motto"><span class="half"><span class="s">The way we do</span> <span class="w">anything</span></span> <span class="half"><span class="s">is the way we do</span> <span class="w e">everything.</span></span></p>
       </div>
@@ -1106,7 +1114,7 @@
     const pb = t.closest("[data-piece]");
     if (pb) {
       // paragraphs from blank-line-separated text; a quote opens on the first and closes on the last
-      const paras = (s, open = "", close = "") => { const ps = String(s || "").split(/\n{2,}/).filter(x => x.trim()); return ps.map((t, j) => `<p>${j === 0 ? open : ""}${e(t)}${j === ps.length - 1 ? close : ""}</p>`).join(""); };
+      const paras = (s, open = "", close = "") => { const ps = String(s || "").split(/\n{2,}/).filter(x => x.trim()); return ps.map((t, j) => `<p>${j === 0 ? open : ""}${U.rich(t)}${j === ps.length - 1 ? close : ""}</p>`).join(""); };
       const i = +pb.dataset.piece, p = P.pieces[i];
       return show("piece", `
         <div class="top"><img alt="${e(p.composer)}" src="${PH.photoFor({ name: p.composer, photo: p.composerPhoto }, PAL)}">
@@ -1136,7 +1144,7 @@
     const sf = t.closest("[data-staff]");
     if (sf) {
       const s = U.staff(P.lessonStaff[+sf.dataset.staff]);
-      return show("person", `<img class="photo" alt="" src="${PH.photoFor(s, PAL)}"><div class="in"><h3>${e(s.name)}</h3><div class="role">${e(s.role)}</div><div class="bio">${U.paras(s.bio)}</div>${s.link ? `<a class="link" href="${e(s.link)}">${e(s.linkLabel)} →</a>` : ""}</div>`, { "--c": sf.style.getPropertyValue("--sc") });
+      return show("person", `<img class="photo" alt="" src="${PH.photoFor(s, PAL)}"><div class="in"><h3>${e(s.name)}</h3><div class="role">${e(s.role)}</div>${s.bio ? `<div class="bio">${U.paras(s.bio)}</div>` : ""}${s.link ? `<a class="link" href="${e(s.link)}">${e(s.linkLabel)} →</a>` : ""}</div>`, { "--c": sf.style.getPropertyValue("--sc") });
     }
   });
 })();

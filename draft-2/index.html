@@ -234,7 +234,7 @@
           <img alt="${e(d.name)}" src="${PH.photoFor(d, PAL, { fontSize: 28 })}">
           <div class="body">
             <h3>${e(d.name)}</h3><div class="role">${e(d.role)}</div><div class="teach">${e(d.teaches || "")}</div>
-            <blockquote>${e(d.quote)}</blockquote>
+            ${d.quote ? `<blockquote>${e(d.quote)}</blockquote>` : ""}
             <button class="more" data-director="${i}">Read full bio</button>
           </div>
         </article>`).join("")}

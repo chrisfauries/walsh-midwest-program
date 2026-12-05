@@ -257,7 +257,7 @@
       ${P.directors.map((d, i) => `
         <article class="feature" id="d${i}">
           <div class="top"><img alt="${e(d.name)}" src="${PH.photoFor(d, PAL)}"><div><h3>${e(d.name)}</h3><div class="role">${e(d.role)}</div><div class="teach">${e(d.teaches || "")}</div></div></div>
-          <p class="pull">“${e(d.quote)}”</p>
+          ${d.quote ? `<p class="pull">“${e(d.quote)}”</p>` : ""}
           <div class="bio">${U.paras(d.bio)}</div>
           <button class="linkbtn" data-expand="d${i}">Continue reading</button>
         </article>`).join("")}

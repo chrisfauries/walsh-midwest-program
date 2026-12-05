@@ -265,7 +265,7 @@
   P.directors.forEach((d, i) => {
     slides.push(`<section class="slide director"><div class="bgimg"><img alt="${e(d.name)}" src="${PH.photoFor(d, PAL)}"></div>
       <div class="in"><div class="k">${i === 0 ? "Conductor" : "Directors"}</div><h2>${e(d.name)}</h2><div class="role">${e(d.role)}</div><div class="t">${e(d.teaches || "")}</div>
-      <q>${e(d.quote)}</q><button class="more" data-director="${i}">Read bio ↑</button></div></section>`);
+      ${d.quote ? `<q>${e(d.quote)}</q>` : ""}<button class="more" data-director="${i}">Read bio ↑</button></div></section>`);
   });
 
   slides.push(`<section class="slide staff"><div class="in">
