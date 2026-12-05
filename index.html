@@ -577,7 +577,8 @@
     html.fx .scene .head h2 { --d: 120ms; }
     html.fx .scene :is(.tip, .lede) { --d: 420ms; }
     html.fx .scene .prog li { transform: translateX(-36px); --d: 360ms; --step: 70ms; }
-    html.fx .group .shot img:not(.bg) { transform: scale(.95); transition-duration: 1.2s, 2.2s; }
+    /* list every property: the zoomable-photo hover rule (img[data-zoom]) would otherwise leave only filter animating */
+    html.fx .group .shot img:not(.bg) { transform: scale(.95); transition-property: opacity, transform, filter; transition-duration: 1.2s, 2.2s, .2s; transition-timing-function: ease, cubic-bezier(.2,.75,.2,1), ease; }
     html.fx .group .shot figcaption { --d: 200ms; }
     html.fx .scene :is(.faces button, .mosaic button, .staff button) { transform: scale(.6); --d: 280ms; }
     html.fx .scene .faces button { --step: 70ms; }
