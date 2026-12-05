@@ -570,7 +570,24 @@ window.PROGRAM.mock = {
     "William Wood": "[Draft] Our percussion section works like a team. Everyone knows exactly where they need to be.",
     "Avery Tyler": "[Draft] I hope the audience can feel how much fun we're having up here.",
   },
-  staffBios: {},
+  staffBios: {
+    "Beth Behning": "[Draft] Beth Behning is a flutist and teacher in the Austin area who has coached Walsh flute students for many years. She focuses on a beautiful, centered tone and strong fundamentals, and her students regularly perform in region bands and at solo and ensemble contests.",
+    "Ji Soo Yoon": "[Draft] Ji Soo Yoon is a flutist who performs with chamber groups and orchestras throughout Central Texas. She loves helping young players find their own voice on the instrument and builds every lesson around tone, technique, and musical expression.",
+    "Danny Cruz": "[Draft] Danny Cruz is an oboist and reed maker who teaches double-reed students across Round Rock ISD. He helps each student build a reliable reed and a confident sound, and he enjoys watching young oboists grow into leaders of their bands.",
+    "Daniel Zaldana": "[Draft] Daniel Zaldana is a bassoonist who performs regularly in the Austin area. He has taught Walsh bassoonists for several seasons, guiding them from their very first notes to region and all-state audition music.",
+    "Sam Spidle": "[Draft] Sam Spidle is a clarinetist and educator who teaches a large private studio in Round Rock. Sam's lessons focus on clean technique, a dark and resonant sound, and the practice habits that help students succeed long after middle school.",
+    "Kevin Gibbs": "[Draft] Kevin Gibbs is a saxophonist who performs in both classical and jazz settings. He brings that versatility to his lessons, helping Walsh saxophonists develop a flexible sound, solid technique, and a love of improvisation.",
+    "Dustin Hunter": "[Draft] Dustin Hunter is a saxophonist and teacher who has worked with Walsh students for several years. He is known for patient, encouraging lessons and for helping students prepare confidently for auditions and solo performances.",
+    "Gilbert Elorreaga": "[Draft] Gilbert Elorreaga is a trumpeter who has performed across Texas in orchestras, jazz bands, and Latin ensembles. He teaches Walsh trumpet students the fundamentals of endurance, range, and a bright, singing sound.",
+    "Dr. Emily Tourgeman": "[Draft] Dr. Emily Tourgeman is a trumpeter, educator, and active performer in Central Texas. Her teaching blends a performer's perspective with thoughtful pedagogy, and she loves helping students discover what they are capable of.",
+    "Eileen Kane": "[Draft] Eileen Kane is a horn player who performs with orchestras and chamber ensembles in the Austin area. She has helped build the Walsh horn section into one of the strongest in the region, one student at a time.",
+    "Alex Doolittle": "[Draft] Alex Doolittle is a low brass specialist who teaches trombone, euphonium, and tuba students throughout Round Rock ISD. His lessons emphasize a full, relaxed sound and efficient air, the foundation of every great low brass player.",
+    "Ian Vinciguerra": "[Draft] Ian Vinciguerra is a trombonist who performs regularly in orchestral and commercial settings. He enjoys helping young trombonists develop smooth slide technique and the confidence to play out with a big, beautiful sound.",
+    "Miguel Gonzales": "[Draft] Miguel Gonzales is a euphonium player and educator who has taught Walsh students for several years. He is passionate about lyrical playing and helps each student find the singing quality that makes the euphonium special.",
+    "Zach Bixler": "[Draft] Zach Bixler is a tubist who performs with ensembles across Central Texas. He teaches Walsh tuba students to be the steady, resonant foundation that every band depends on.",
+    "Jane Botkin": "[Draft] Jane Botkin is a percussionist and teacher with deep experience in concert, mallet, and marching percussion. She has guided many Walsh percussionists to region and all-state honors and helped prepare the program's award-winning percussion ensembles.",
+    "Conor Nolan": "[Draft] Conor Nolan is a percussionist who performs in orchestral, chamber, and contemporary settings. He works with Walsh percussionists on snare, mallets, and timpani, with a focus on precision, musicality, and good practice habits.",
+  },
 };
 
 /* ---------- helpers shared by all drafts ---------- */
@@ -600,7 +617,7 @@ window.PROGRAM_UTIL = {
     return {
       ...t,
       role: `${t.instrument} · Private Lesson Teacher`,
-      bio: t.bio || (window.PROGRAM.mock || {}).staffBios?.[t.name] || "",
+      bio: t.bio || (window.PROGRAM.mock || {}).staffBios?.[t.name] || `[Placeholder bio] ${t.name} teaches private ${t.instrument.toLowerCase()} lessons for Walsh Band students.\n\n[Add their degrees, performing experience, ensembles, and how many years they have taught at Walsh.]`,
       bioPlaceholder: !t.bio,
       link: t.link || "",
       linkLabel: t.linkLabel || "Studio website",
