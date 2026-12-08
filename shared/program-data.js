@@ -355,15 +355,17 @@ Throughout the year, Walsh Band students participate in multiple mentoring progr
 
 Thank you for the hours you poured into building unforgettable moments of artistry. You filled our school with color, kindness, and selflessly mentored the next generation of the Walsh Band.
 
-Never let anyone tell you that you are talented. You worked for every success you have achieved and we could not be more proud of you.`,
+Never let anyone simplify your success by saying that you're just talented. You worked for every success you have achieved and we could not be more proud of you. Thank you for the musical memories that we've shared together. We could not be more proud of you.`,
     signedBy: "— The Walsh Band Directors",
   },
 
   // Directors together, shown in the closing section
   directorsPhoto: { photo: "images/directors.webp", width: 1600, height: 918, caption: "The Walsh Band directors: Stone Wang, Jennifer Bergeron, Zachary Glaser, and Chris Fauries" },
 
-  thanksHeading: "To Our Wonderful Parents",
-  thanks: "The Walsh Band Directors are in awe of your implicit trust in our program and your constant involvement in your child's music education. Thank you for always rising up to the occasion for every favor we ask, every unfulfilled need, every extra meal during busy concert times, every percussion load, every uniform fitting, and everything that couldn't reasonably fit in this message. We hope you know we see your kid for who they are and who they can be every single day, and the directors have the highest gratitude for the amazing parents that support these musicians through their hard work and their successes. The Walsh Honor Band success is your success, and we'll remember you for being the village that any kid would want to be raised in.",
+  thanksHeading: "To Our Wonderful Walsh Band Parents",
+  thanks: `Words can barely capture how grateful the Walsh Band Directors are for your implicit trust in our program and your tireless commitment to your child's music education. Behind every great performance is a dedicated community of parents who never hesitate to step up. Whether you are organizing extra meals during hectic concert weeks, hauling percussion equipment, helping with uniform fittings, or quietly handling a hundred small tasks that go unseen, your generosity keeps this program moving forward.
+
+Please know that we see your children for who they are and all that they can be every single day. Seeing their dedication, resilience, and musical growth is our greatest joy, and we have the highest appreciation for the families who make it possible. The success of the Walsh Honor Band belongs to you just as much as it does to them. Thank you for being the kind of supportive village any child would be lucky to grow up in.`,
   thanksSignedBy: "— The Walsh Band Directors",
 };
 
