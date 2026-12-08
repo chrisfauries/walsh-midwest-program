@@ -240,20 +240,18 @@ window.PROGRAM = {
       name: "Jennifer Bergeron",
       role: "Director of Bands",
       photo: "images/staff/jennifer-bergeron.webp",
-      teaches: "Honor Band · assists Symphonic & Concert Bands",
-      bio: `Jennifer Bergeron is in her twenty-first year of teaching and has been a band director at Walsh Middle School in Round Rock, Texas since 2012.
+      bio: `Jennifer Bergeron is in her twenty-third year of teaching and has served as a band director at Walsh Middle School in Round Rock, Texas, since 2012.
 
-Ms. Bergeron's bands at Walsh have consistently been awarded unanimous first division ratings, Best in Class, and Overall Outstanding Band honors at festivals around the state. The Walsh Honor Band was selected to perform at The Midwest Clinic in December 2021 in Chicago, IL. The program at Walsh consistently earns the distinction as a National Winner in the Foundation for Music Education's Mark of Excellence Competition. In 2019 and 2025, the Walsh Honor Band was recognized in the top 10 CCC bands in the state of Texas. In 2018, the Walsh percussion ensemble was featured at the Percussive Arts Society International Convention as the middle school division winner of the International Percussion Ensemble Competition. Ms. Bergeron is a frequent guest clinician and lecturer.
+Under Ms. Bergeron's leadership, the Walsh bands have earned numerous state and national recognitions for excellence in music education. Notable national performances under her direction include The Midwest Clinic in Chicago in December 2021 and December 2026, The National Concert Band Festival in 2024, and the Percussive Arts Society International Convention in 2018. The Walsh Band has repeatedly been recognized among the top 10 CCC bands in Texas.
 
-Under Ms. Bergeron's direction, the students at Walsh have multiple opportunities each year to participate in solo recitals and a prolific chamber music program, as well as concert bands. She is honored to share her passion for music and learning with the Walsh students each day and has the great pleasure of being supported by an outstanding staff who reflect the same desire to provide quality music education.
+Alongside concert band performance, Ms. Bergeron cultivates a robust chamber music program frequently performing at community events throughout the year. The Walsh Premier Brass Ensemble was a featured chamber group at the Texas Music Educators 2024 convention.
 
-Ms. Bergeron received her Bachelor of Music Education degree from Louisiana State University, where she participated in numerous performing groups including the Wind Ensemble under the direction of Frank Wickes.`,
+A sought-after guest clinician and lecturer, Ms. Bergeron holds a Bachelor of Music Education degree from Louisiana State University, where she performed with the Wind Ensemble under Frank Wickes. She is grateful to work alongside a dedicated staff who share her commitment to high-quality music education and creating a nurturing environment for every child in the Walsh program. The Walsh Band's mantra, *The way we do anything is the way we do everything*, serves as a cornerstone for the program's culture of expressive music-making, joyful teaching, and a detailed approach to helping every student succeed.`,
     },
     {
       name: "Stone Wang",
       role: "Assistant Director of Bands",
       photo: "images/staff/stone-wang.webp",
-      teaches: "Symphonic Band · assists Honor & Concert Bands",
       bio: `Stone Wang is a Texas native who grew up in Houston. Mr. Wang attended The University of Texas at Austin, where he studied horn under Pat Hughes and received his Bachelor's degree in Music Studies. During his time at UT, he performed in many ensembles including the UT Wind Ensemble under the direction of Jerry Junkin.
 
 Mr. Wang's teaching experience includes a diverse range of students and ensembles. He has been a part of the Phantom Regiment Drum and Bugle Corps brass education staff since the 2019 Drum Corps International season, and is a regular consultant, choreographer, and adjudicator of the marching arts.
@@ -264,7 +262,6 @@ Mr. Wang is grateful to be a part of the Walsh Band family and is excited to sha
       name: "Zachary Glaser",
       role: "Assistant Director of Bands",
       photo: "images/staff/zachary-glaser.webp",
-      teaches: "Concert & Intermediate Bands · assists Honor & Symphonic Bands",
       bio: `Zachary Glaser, a native of Salem, Oregon, holds a Bachelor of Music in Trombone Performance from Rice University, where he performed in the Shepherd School Symphony Orchestra under the direction of Larry Rachleff as well as numerous chamber groups in Houston. He earned a Master of Music in Wind Conducting Performance from the University of Oregon.
 
 Mr. Glaser has taught a diverse range of ensembles spanning middle school, high school, and collegiate levels, including concert bands, jazz ensembles, chamber groups, and marching bands, as well as conducting and leadership courses. His musical and educational philosophies have been shaped by mentors including Allen Barnhill, Dr. Dennis Llinás, Jerry Hou, Todd Zimbelman, and Carson Keeble.
@@ -275,7 +272,6 @@ At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of hi
       name: "Chris Fauries",
       role: "Percussion Director",
       photo: "images/staff/chris-fauries.webp",
-      teaches: "Percussion · all Walsh bands",
       bio: `Chris Fauries has volunteered as a percussion teacher at Walsh Middle School since the 2024–2025 school year. He teaches the beginning percussion class and the percussionists in the seventh and eighth grade bands, and directs the Walsh Percussion Ensemble after school.
 
 Mr. Fauries is no stranger to the Walsh band hall. He served as an Assistant Band Director at Walsh from 2016 to 2019, where he taught the Symphonic and Concert Bands, taught the horn, percussion, and double reed beginner classes, assisted with the clarinet and low brass beginner classes, and directed the Walsh Percussion Ensemble. In 2018, the ensemble was named the middle school division winner of the International Percussion Ensemble Competition and traveled to Indianapolis, Indiana, where they performed an hour-long concert on the world stage at the Percussive Arts Society International Convention.
@@ -286,22 +282,44 @@ Originally from New Orleans, Mr. Fauries is a graduate of Louisiana State Univer
 
   // ---- Private lesson staff (from the Fall Concert program) -------------
   lessonStaff: [
-    { name: "Beth Behning", instrument: "Flute", photo: "images/staff/beth-behning.webp" },
-    { name: "Ji Soo Yoon", instrument: "Flute", photo: "images/staff/ji-soo-yoon.webp" },
-    { name: "Danny Cruz", instrument: "Oboe", photo: "images/staff/danny-cruz.webp" },
-    { name: "Daniel Zaldana", instrument: "Bassoon", photo: "images/staff/daniel-zaldana.webp" },
-    { name: "Sam Spidle", instrument: "Clarinet", photo: "images/staff/sam-spidle.webp" },
-    { name: "Kevin Gibbs", instrument: "Saxophone", photo: "images/staff/kevin-gibbs.webp" },
-    { name: "Dustin Hunter", instrument: "Saxophone", photo: "images/staff/dustin-hunter.webp" },
-    { name: "Gilbert Elorreaga", instrument: "Trumpet", photo: "images/staff/gilbert-elorreaga.webp" },
-    { name: "Dr. Emily Tourgeman", instrument: "Trumpet", photo: "images/staff/emily-tourgeman.webp" },
-    { name: "Eileen Kane", instrument: "Horn", photo: "images/staff/eileen-kane.webp" },
-    { name: "Alex Doolittle", instrument: "Trombone & Low Brass", photo: "images/staff/alex-doolittle.webp" },
-    { name: "Ian Vinciguerra", instrument: "Trombone", photo: "images/staff/ian-vinciguerra.webp" },
-    { name: "Miguel Gonzales", instrument: "Euphonium", photo: "images/staff/miguel-gonzales.webp" },
-    { name: "Zach Bixler", instrument: "Tuba", photo: "images/staff/zach-bixler.webp" },
-    { name: "Jane Botkin", instrument: "Percussion", photo: "images/staff/jane-botkin.webp" },
-    { name: "Conor Nolan", instrument: "Percussion", photo: "images/staff/conor-nolan.webp" },
+    { name: "Beth Behning", instrument: "Flute", photo: "images/staff/beth-behning.webp",
+      bio: `Beth has been a private flute instructor in Round Rock ISD for 30 years, and is grateful to support the exciting Walsh Band Program. She studied Flute and Music Education at the University of Iowa and Indiana University, and continues to learn from her amazing directors, colleagues and students.
+
+Beth is passionate about helping students discover their unique talents and gifts, nurturing their love for music and excellence in creating and sharing it, and building character, confidence and relationships through the life lessons a strong caring band program like Walsh provides.` },
+    { name: "Ji Soo Yoon", instrument: "Flute", photo: "images/staff/ji-soo-yoon.webp",
+      bio: `Ji Soo Yoon is an Austin-area flutist and educator dedicated to inspiring young musicians. She holds a Master of Music in Flute Performance from The University of Texas at Austin (2025). Currently serving on the private lesson faculty for the Walsh Middle School Band in Round Rock ISD, Ji Soo brings strong performance training and a supportive, student-centered approach to helping flutists build solid fundamentals and confidence.` },
+    { name: "Danny Cruz", instrument: "Oboe", photo: "images/staff/danny-cruz.webp",
+      bio: `Danny Cruz is an active performer and educator now serving the Greater Austin area. Holding a degree in Oboe Performance and Music Education from the Eastman School of Music, he brings 11 years of teaching experience, including in Klein ISD and his online private studio. A freelancer and Orchestra of the Americas member, he has performed over nine solo recitals across the U.S. and appeared at festivals in Germany, Luxembourg, Aruba, and Banff. Above all, he is passionate about helping students find their voice through their instrument.` },
+    { name: "Daniel Zaldana", instrument: "Bassoon", photo: "images/staff/daniel-zaldana.webp",
+      bio: `Daniel Zaldana is a bassoonist and educator in the greater Austin area. He holds degrees from the University of Michigan (B.Mus) and McGill University (M.Mus). Daniel has performed professionally and as a fellow with various ensembles across North America and Spain, including L'Orchestre Classique de Montréal, Illinois Symphony Orchestra, Orquesta Sinfonica Freixenet del Encuentro, and St. Louis Opera Theatre. As an educator, Daniel enjoys working with students of all ages and helping them develop their musical skills, confidence, and enjoyment of music!` },
+    { name: "Sam Spidle", instrument: "Clarinet", photo: "images/staff/sam-spidle.webp",
+      bio: `Sam Spidle is a Round Rock native and clarinet instructor who teaches all clarinet students at Walsh Middle School. A graduate of the University of North Texas with a degree in music education, he specializes in tailoring private lessons to align directly with what individual students and the Walsh Band program need to thrive. He helps young musicians build strong fundamentals and reach their full potential.` },
+    { name: "Kevin Gibbs", instrument: "Saxophone", photo: "images/staff/kevin-gibbs.webp",
+      bio: `Kevin earned his bachelor's degree in music performance with emphasis in classical saxophone from The University of Texas at Austin where he studied with world-renowned saxophonist and teacher, Harvey Pittel. While at UT, Kevin performed with the UT Symphony Band, the UT Wind Ensemble, Tex Sax, and the UT Jazz Ensemble. He has played in several rock, jazz, and funk influenced bands in Austin, such as Navin's Thermos, About:Blank, and Price Hill.
+
+Kevin has been teaching private lessons at schools in Austin, Leander, and Round Rock ISD since 2003. He lives with his wife, Sarah, their twin sons, and their dog, Mattie, in Round Rock.` },
+    { name: "Dustin Hunter", instrument: "Saxophone", photo: "images/staff/dustin-hunter.webp",
+      bio: `Dustin Hunter is an active performer and music educator. He regularly freelances, playing all styles of music: contemporary, classical, jazz, funk, Latin, and show music. Dustin works with many high school and middle school students teaching private lessons, marching band camps, and giving masterclasses. Noteworthy performances include being featured as a soloist with the Louisiana State University Wind Ensemble, the Cool Winter Nights and Hot Jazz Big Band, and a performance at the 2012 North American Saxophone Alliance Regional Conference. He is also a member of local Austin band, Honey Made. Dustin holds a Bachelor of Music Performance degree from Louisiana State University and a Master of Music from the University of New Mexico.` },
+    { name: "Gilbert Elorreaga", instrument: "Trumpet", photo: "images/staff/gilbert-elorreaga.webp",
+      bio: `Gilbert Elorreaga is a trumpeter for Latin-funk and cumbia powerhouse Grupo Fantasma and the progressive funk ensemble Brownout, based in Austin, Texas. With Grupo Fantasma, he was a 2008 Grammy Award nominee and a 2010 Grammy winner in the Best Latin Rock category for the album *El Existencial*, and the band served as the backing ensemble for several tours with the late artist Prince. In 2013, Gilbert was inducted into the Austin Music Hall of Fame for his contributions to the Austin music scene.
+
+He is also a dedicated teacher, having maintained a studio of approximately 80 trumpet students since 2000. He's placed students in the highly competitive Texas All-State Bands and Orchestras every year for the last decade. Many of his students have earned scholarships to prestigious music programs, including The University of Texas at Austin; University of North Texas; Baylor; Cleveland Institute of Music; San Francisco Conservatory; Mannes School of Music; and Eastman. Gilbert lives in Austin with his wife, Laura, and two daughters, Elena and Ashley. He is an alumnus of Texas State University, where he studied with Dr. Keith Winking.` },
+    { name: "Dr. Emily Tourgeman", instrument: "Trumpet", photo: "images/staff/emily-tourgeman.webp",
+      bio: `Dr. Emily Tourgeman is a greater Austin-area middle school trumpet instructor, performer with the Central Texas Philharmonic and Austin Symphony, and Visiting Adjunct Professor at Southwestern University. She holds a DMA from UT Austin, an MM from Mannes, and dual BMs from the Hartt School. A 2023 National Trumpet Competition first-prize winner, she emphasizes strong fundamentals alongside digital fluency and recording skills to prepare students for versatile musical futures.` },
+    { name: "Eileen Kane", instrument: "Horn", photo: "images/staff/eileen-kane.webp",
+      bio: `Eileen Kane is a horn player and educator who has developed a strong, extensive private studio of horn students from Round Rock, Leander, and Lake Travis ISD. This is Ms. Kane's 8th year teaching at Walsh, and she is grateful to have the opportunity to help so many students find enjoyment and success through horn playing. In addition to teaching and performing in the area, Ms. Kane also serves as a Camp Director and Co-Founder for Austin Horn Camp. Prior to living in Austin, Ms. Kane earned her Master's in Horn Performance at the University of Akron, her Bachelor's in Music Education at Indiana University of Pennsylvania, and taught private horn lessons in Pennsylvania, Michigan, and Ohio.` },
+    { name: "Alex Doolittle", instrument: "Trombone & Low Brass", photo: "images/staff/alex-doolittle.webp",
+      bio: `Alex Doolittle is an Austin-based low-brass specialist, educator, and performer. He holds a Master's in Euphonium Performance from Columbus State University and a Bachelor's in Music Education and Performer's Certificate from the University of South Carolina. A Carolina Crown brass staff member and alumnus releasing his debut solo album in 2026, Alex focuses on building strong fundamentals, efficient practice habits, and artistic expression to help students succeed in the classroom, on stage, and beyond.` },
+    { name: "Ian Vinciguerra", instrument: "Trombone", photo: "images/staff/ian-vinciguerra.webp",
+      bio: `Ian Vinciguerra is an Austin-based low brass educator serving on the brass staffs for the Crossmen and Lonestar Regiment. He also maintains an active private lesson studio in Round Rock and Liberty Hill ISDs, where his students regularly earn top honors at TMEA auditions and solo competitions. An accomplished performer, he is a six-year drum corps alum with Genesis and the Crossmen, where he served as a three-time soloist and Horn Sergeant.` },
+    { name: "Miguel Gonzales", instrument: "Euphonium", photo: "images/staff/miguel-gonzales.webp",
+      bio: `Miguel Gonzales is a euphonium player and educator teaching euphonium and tuba in the Austin area. He holds a B.M. in Euphonium Performance from the University of Texas at Austin and has been recognized in many regional and international euphonium competitions. His lessons focus on developing gorgeous tone, advanced musicianship and technique, and a lasting love of music among his students.` },
+    { name: "Zach Bixler", instrument: "Tuba", photo: "images/staff/zach-bixler.webp",
+      bio: `Zach Bixler is a North Austin tuba performer and private lesson teacher with a studio of over 70 students. He holds a Bachelor's in Music Education from Texas Tech University, where he studied with Dr. Kevin Wass and performed with the Lubbock Symphony Orchestra and Hub City Brass Quintet. A Round Rock native and Teupha Camp instructor since 2018, Zach draws on his own Texas band background to mentor local students through the unique challenges and rewards of school band programs.` },
+    { name: "Jane Botkin", instrument: "Percussion", photo: "images/staff/jane-botkin.webp",
+      bio: `Jane Botkin brings 35 years of music education experience to the Austin community. She holds a BME from Bowling Green State University and a Master's in percussion performance from the University of Michigan. Her distinguished career includes serving on the Interlochen Percussion Faculty, Longhorn Band Faculty, and as the founding head band director at Cedar Park Middle School. Now retired from public school teaching, she gives back as a dedicated private lesson instructor and freelance musician.` },
+    { name: "Conor Nolan", instrument: "Percussion", photo: "images/staff/conor-nolan.webp",
+      bio: `Conor Nolan is an Austin-based percussion instructor who holds degrees from Central Michigan University and a Master's from the University of Wyoming. He currently teaches with the award-winning band programs at Vista Ridge High School, Wiley Middle School, Stiles Middle School, and Walsh Middle School. Known for his dedication and personalized approach, Conor focuses on building strong technical foundations and fostering confidence, ensuring every student has the tools needed to achieve their full potential.` },
   ],
   lessonStaffIntro: "Our wonderful team of private lesson teachers are accomplished performers and dedicated educators. They bring decades of experience to help our students reach the highest level of performance excellence. The Walsh Band would not be the same without the collaboration of ideas and dedication to the success of every student in our program.",
   lessonStaffBioPlaceholder: "[Draft] A short paragraph about this teacher's background, performing career, and how long they have taught Walsh students.",
