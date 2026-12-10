@@ -252,21 +252,27 @@ A sought-after guest clinician and lecturer, Ms. Bergeron holds a Bachelor of Mu
       name: "Stone Wang",
       role: "Assistant Director of Bands",
       photo: "images/staff/stone-wang.webp",
-      bio: `Stone Wang is a Texas native who grew up in Houston. Mr. Wang attended The University of Texas at Austin, where he studied horn under Pat Hughes and received his Bachelor's degree in Music Studies. During his time at UT, he performed in many ensembles including the UT Wind Ensemble under the direction of Jerry Junkin.
+      bio: `Stone Wang is a Texas native who grew up in Houston, Texas, and has taught the Walsh Band since 2020.
 
-Mr. Wang's teaching experience includes a diverse range of students and ensembles. He has been a part of the Phantom Regiment Drum and Bugle Corps brass education staff since the 2019 Drum Corps International season, and is a regular consultant, choreographer, and adjudicator of the marching arts.
+Since 2020, Mr. Wang has both assisted and led Walsh ensembles to local, state, and national honors and performances. This includes Walsh performances at the Midwest Clinic, the National Concert Band Festival, the TMEA Honor Band process, and regional UIL evaluations. He also champions chamber groups for young musicians; he founded the Walsh Premier Brass, which performed at the TMEA 2024 convention.
 
-Mr. Wang is grateful to be a part of the Walsh Band family and is excited to share his love for music, learning, and community with the students, parents, and teachers of the Walsh Band. In his spare time, he enjoys learning new recipes, lifting weights, reading, and taking naps under the sun in his backyard.`,
+Mr. Wang's teaching experience includes a diverse range of students and ensembles. Mr. Wang has been a part of the Phantom Regiment Drum and Bugle Corps brass education staff since the 2019 Drum Corps International competitive season, and has been the assistant brass caption head since 2025. Mr. Wang is also a regular consultant and adjudicator of the marching arts.
+
+Mr. Wang attended The University of Texas at Austin, where he studied horn under horn professor Pat Hughes and received his Bachelor's degree in Music Studies. During his time at UT, Mr. Wang performed in many ensembles including the UT Wind Ensemble under the direction of Jerry Junkin.
+
+Mr. Wang is grateful for the opportunity to be a part of the Walsh Band family. The gift of music is something Mr. Wang cherishes always, and he is excited to be able to share his love for music, learning, and community with the students, parents, and teachers of the Walsh Band.`,
     },
     {
       name: "Zachary Glaser",
       role: "Assistant Director of Bands",
       photo: "images/staff/zachary-glaser.webp",
-      bio: `Zachary Glaser, a native of Salem, Oregon, holds a Bachelor of Music in Trombone Performance from Rice University, where he performed in the Shepherd School Symphony Orchestra under the direction of Larry Rachleff as well as numerous chamber groups in Houston. He earned a Master of Music in Wind Conducting Performance from the University of Oregon.
+      bio: `Zachary Glaser, a native of Salem, Oregon, holds a Bachelor of Music in Trombone Performance from Rice University. During his time at Rice, he had the privilege of performing in the prestigious Shepherd School Symphony Orchestra under the direction of Larry Rachleff, as well as numerous chamber music groups in Houston. He furthered his education at the University of Oregon, earning a Master of Music in Wind Conducting.
 
-Mr. Glaser has taught a diverse range of ensembles spanning middle school, high school, and collegiate levels, including concert bands, jazz ensembles, chamber groups, and marching bands, as well as conducting and leadership courses. His musical and educational philosophies have been shaped by mentors including Allen Barnhill, Dr. Dennis Llinás, Jerry Hou, Todd Zimbelman, and Carson Keeble.
+Mr. Glaser has taught a diverse range of ensembles and programs, spanning middle school, high school, and collegiate levels. His experience includes leading concert bands, jazz ensembles, chamber groups, and marching bands, as well as teaching conducting and leadership courses.
 
-At Walsh, Mr. Glaser is excited to inspire and nurture the musical talents of his students, fostering a love of music that will last a lifetime. In his leisure time he enjoys reading, cooking, tending to his house plant collection, and discovering new hiking trails.`,
+His musical and educational philosophies have been largely shaped by his mentors, including Allen Barnhill, Dr. Dennis Llinás, Jerry Hou, Todd Zimbelman, and Carson Keeble.
+
+At Walsh Middle School, Mr. Glaser works hard to inspire and nurture the musical talents of his students, fostering a love of music that will last a lifetime.`,
     },
     {
       name: "Chris Fauries",
@@ -301,9 +307,7 @@ Kevin has been teaching private lessons at schools in Austin, Leander, and Round
     { name: "Dustin Hunter", instrument: "Saxophone", photo: "images/staff/dustin-hunter.webp",
       bio: `Dustin Hunter is an active performer and music educator. He regularly freelances, playing all styles of music: contemporary, classical, jazz, funk, Latin, and show music. Dustin works with many high school and middle school students teaching private lessons, marching band camps, and giving masterclasses. Noteworthy performances include being featured as a soloist with the Louisiana State University Wind Ensemble, the Cool Winter Nights and Hot Jazz Big Band, and a performance at the 2012 North American Saxophone Alliance Regional Conference. He is also a member of local Austin band, Honey Made. Dustin holds a Bachelor of Music Performance degree from Louisiana State University and a Master of Music from the University of New Mexico.` },
     { name: "Gilbert Elorreaga", instrument: "Trumpet", photo: "images/staff/gilbert-elorreaga.webp",
-      bio: `Gilbert Elorreaga is a trumpeter for Latin-funk and cumbia powerhouse Grupo Fantasma and the progressive funk ensemble Brownout, based in Austin, Texas. With Grupo Fantasma, he was a 2008 Grammy Award nominee and a 2010 Grammy winner in the Best Latin Rock category for the album *El Existencial*, and the band served as the backing ensemble for several tours with the late artist Prince. In 2013, Gilbert was inducted into the Austin Music Hall of Fame for his contributions to the Austin music scene.
-
-He is also a dedicated teacher, having maintained a studio of approximately 80 trumpet students since 2000. He's placed students in the highly competitive Texas All-State Bands and Orchestras every year for the last decade. Many of his students have earned scholarships to prestigious music programs, including The University of Texas at Austin; University of North Texas; Baylor; Cleveland Institute of Music; San Francisco Conservatory; Mannes School of Music; and Eastman. Gilbert lives in Austin with his wife, Laura, and two daughters, Elena and Ashley. He is an alumnus of Texas State University, where he studied with Dr. Keith Winking.` },
+      bio: `Austin-based trumpeter Gilbert Elorreaga performs with Latin-funk powerhouse Grupo Fantasma and progressive funk ensemble Brownout. With Grupo Fantasma, he won a 2010 Grammy for *El Existencial*, toured alongside Prince, and was inducted into the Austin Music Hall of Fame in 2013. A Texas State University alumnus, he has taught a studio of 80 trumpet students since 2000, consistently placing students in Texas All-State ensembles and top collegiate music programs. He lives in Austin with his wife and two daughters.` },
     { name: "Dr. Emily Tourgeman", instrument: "Trumpet", photo: "images/staff/emily-tourgeman.webp",
       bio: `Dr. Emily Tourgeman is a greater Austin-area middle school trumpet instructor, performer with the Central Texas Philharmonic and Austin Symphony, and Visiting Adjunct Professor at Southwestern University. She holds a DMA from UT Austin, an MM from Mannes, and dual BMs from the Hartt School. A 2023 National Trumpet Competition first-prize winner, she emphasizes strong fundamentals alongside digital fluency and recording skills to prepare students for versatile musical futures.` },
     { name: "Eileen Kane", instrument: "Horn", photo: "images/staff/eileen-kane.webp",
@@ -355,7 +359,7 @@ Throughout the year, Walsh Band students participate in multiple mentoring progr
 
 Thank you for the hours you poured into building unforgettable moments of artistry. You filled our school with color, kindness, and selflessly mentored the next generation of the Walsh Band.
 
-Never let anyone simplify your success by saying that you're just talented. You worked for every success you have achieved and we could not be more proud of you. Thank you for the musical memories that we've shared together. We could not be more proud of you.`,
+Never let anyone simplify your success by saying that you're just talented. You worked for every success you have achieved and we could not be more proud of you. Thank you for the musical memories that we've shared together.`,
     signedBy: "— The Walsh Band Directors",
   },
 
